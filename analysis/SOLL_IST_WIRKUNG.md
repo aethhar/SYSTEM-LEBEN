@@ -59,3 +59,41 @@ Normativer Maßstab: Würde, Schutz des Lebens und der ökologischen Lebensgrund
 Für die lokale Zementindustrie an die bestehenden Untersuchungen zu NRW-Deposition, Geseke–Erwitte, Schelklingen, historischen Zwangsarbeitsakten und wirtschaftlichen Anreizen anknüpfen. Messlücken nicht als Null interpretieren, fehlende Daten nicht automatisch als absichtliche Verschleierung einstufen. Fortschritte und Gegenbelege ebenso dokumentieren wie Schäden. Keine personenbezogenen Gesundheitsdaten in dieser Ergänzung.
 
 Veröffentlichungsstand: Quellenpfade, Urheber und methodisches Audit ergänzt; Original-PDFs und zugrunde liegende vollständige Messdaten dieser neuen Quellen noch nicht vollständig heruntergeladen, geprüft oder öffentlich gespiegelt. Rechteprüfung, SHA256 und genaue Tabellenfundstellen bei Archivierung ergänzen.
+
+
+## Messnetzabbau und Messabdeckung – Konsolidierung der vorhandenen Arbeiten V30/V31 (17.12.2026)
+
+### Historische amtliche Dokumentation
+LANUV NRW, 22.02.2019, *Dokumentation zur Beurteilung der Luftqualität nach der 39. BImSchV Anlage 3D*, 26 Seiten, [Original-PDF](https://www.lanuk.nrw.de/fileadmin/lanuv/luft/pdf/2019_02_22_Messtellen_Dokumentation.pdf). Lokal unverändert archiviert, SHA256 f165bfb6fba45359a3bccb8afafe4b1fef7d329838463add678889bf8f3ef963; Weiterveröffentlichungsrechte für dieses PDF noch nicht abschließend geprüft. S. 11–13: Zusammenführung TEMES und LIMES zu LUQS, Reduzierung ortsfester Stationen Rhein-Ruhr bei gleichzeitigem Aufbau anderer Stationen; Raster 8 auf 11 km, Hintergrundstationen 2002/03 und weitere Reduktion 2007, SO2-Messplätze reduziert. Theoretische Rasterdichte (8/11)^2 = 52,89 % des Ausgangswerts, also -47,11 %, keine reale Stationszählung. TEMES-Endausbau 76 ortsfeste Stationen; LUQS 2019 54 Basisstationen, unterschiedliche Netzdefinitionen. S. 20: Abbauprüfung im Rahmen der jährlichen Messplanung; politische Vorgaben können laut Dokument Abweichungen begründen. Dies belegt die Möglichkeit politischer Vorgaben, nicht eine konkrete politische Weisung für einen bestimmten Standort. [Berechnung als CSV](../data/derived/nrw-deposition/Auswertung_Raster_20261129.csv).
+
+### Amtliche Staubdepositionsdaten 1996–2024
+[29 Original-XLSX](../data/original/nrw-deposition/), [abgeleitete Daten](../data/derived/nrw-deposition/), [Methoden](../methods/), [SHA256](../SHA256SUMS.txt). Urheber LANUK NRW, Datenlizenz Deutschland Zero 2.0; [Originalportal](https://www.opengeodata.nrw.de/produkte/umwelt_klima/luftqualitaet/luqs/staubniederschlag/). Die V30- und V31-Ergebnisse beruhen auf Jahresmittelwerten und Messpunktlisten.
+
+| Jahr | gelistete Messpunkte | numerische Nickelwerte | amtlich Ni über Immissionswert |
+|---|---:|---:|---:|
+| 2019 | 97 | 96 | 62 |
+| 2020 | 86 | 82 | 54 |
+| 2021 | 88 | 84 | 54 |
+| 2022 | 88 | 83 | 55 |
+| 2023 | 80 | 76 | 49 |
+| 2024 | 60 | 56 | 43 |
+
+2019–2024: gelistete Punkte -38,1 %, numerische Ni-Werte -41,7 %. 48 Kennungen 2019 nicht mehr 2024 gelistet, 11 neu im Endpunktvergleich; keine nachgewiesene Stilllegungszahl. 2002/2003: 584 bzw. 145 numerische Koordinatenzeilen in unterschiedlich strukturierten Exporten; -75,2 % Exportzeilen, nicht gleich Stationsabbau. 2019–24 in diesem Archiv keine Koordinate innerhalb 20 km um den groben Ortsbezug Geseke (UTM32 E466000/N5721000); nächste gelistete Station ca. 68 km. Keine Aussage über andere Messprogramme oder einzelne historische Stationen. Hg/Al nicht als eigene Messspalten in diesen Jahresblättern. Amtliche Schwellenzählungen 2019–24 mit Rundungsregel 30/30 reproduziert; fehlende Werte nicht nullgesetzt.
+
+### Konstante Standorte: tatsächliche Veränderung der gemessenen Deposition
+49 durchgängig vorhandene Kennungen, 45 mit identischen Koordinaten, je Stoff nur durchgängig numerische Werte; keine Nullimputation. Ungewichtete Mittel, kein bevölkerungsrepräsentativer Trend.
+
+| Stoff | n | Mittel 2019 | Mittel 2024 | Änderung |
+|---|---:|---:|---:|---:|
+| Staub (g/m²/d) | 45 | 0,1506 | 0,1575 | +4,54 % |
+| Blei (µg/m²/d) | 43 | 41,03 | 40,96 | -0,19 % |
+| Cadmium (µg/m²/d) | 43 | 0,7442 | 0,6140 | -17,50 % |
+| Arsen (µg/m²/d) | 43 | 2,088 | 2,126 | +1,78 % |
+| Nickel (µg/m²/d) | 43 | 43,11 | 50,16 | +16,37 % |
+
+Nickel Gesamtprogramm: Anteil über IW 62/96 (64,6 %) → 43/56 (76,8 %); konstantes Panel 32/43 (74,4 %) → 31/43 (72,1 %). Unterschiedliche Nenner und Messgrößen erklären, warum Mittelwert und Schwellenanteil verschieden verlaufen können. [Standortpanel und Einzelwerte](../data/derived/nrw-deposition/).
+
+### Gegenbelege und noch offene Originalakten
+LANUK Fachbericht 163, Luftqualität 2024, S. 4 und 9: 52 Basisstationen, 17 Probenahmestellen für Metalle in PM10, keine Ni-Zielwertüberschreitung in PM10; eine As-Zielwertüberschreitung Stolberg. [Original](https://www.lanuk.nrw.de/fileadmin/lanuvpubl/3_fachberichte/LANUK-Fachbericht_163.pdf). Andere Matrix und Einheit als Deposition. [WDMP](https://www.govdata.de/suche/daten/wirkungsdauermessprogramm-wdmp) mit 14 Hintergrundstandorten: Rohdatenanalyse offen. [LANUK Jahresbericht 2024 zur neuen EU-Richtlinie](https://lanuk.validserver.de/das-lanuk/jahresbericht-2024/umsetzung-der-neuen-eu-richtlinie) beschreibt erforderliche Netzerweiterung; tatsächliche Umsetzung stationsscharf prüfen. Internationale EBAS/IMP2022-Daten lokal archiviert, noch nicht vollständig ausgewertet oder öffentlich gespiegelt.
+
+Anschaffungen, Kosten, Betrieb, Verlegungen und Stilllegungen: pro Station und Schadstoff die ursprüngliche Standortentscheidung, Kennung, Koordinaten, Betriebsbeginn/-ende, Messverfahren, Geräteanschaffung und -aussonderung, Haushalts- und Vergabeunterlagen, Personalaufwand, Ausfallzeiten, Ersatzmessung, rechtliche Grundlage, politische/administrative Entscheidung und unabhängige Wirkungskontrolle nachweisen. Benannte amtliche Anlagen: 2019-02-14_Tabelle_Stationshistorie, 2019_02_19_Messnetz 2020, 2000-10-10 Ausgangsbeurteilung, 2018-11-30 Beurteilungsschwellen 2013–2017. Vollständige stationsbezogene Anschaffungs-/Aussonderungsakten und konkrete Entscheidungsvermerke noch nicht belegt; keine erfundenen Kosten oder Verantwortlichkeiten. Lokale Hg-Emissionsfracht und Immissionsmessung strikt trennen. Frühere Arbeitsstände V27–V34 und sämtliche Originale bleiben unverändert auf LaCie. Diese Konsolidierung ist kein Nachweis vollständiger Erschließung aller Bestände.
