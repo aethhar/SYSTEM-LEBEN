@@ -30,3 +30,7 @@ Prüfmaßstab: [AWMF Evidenzbewertung](https://www.awmf.org/regelwerk/auswahl-un
 
 ## Fortschritt
 Themenindex und oben verlinkte aktuelle Quellenanker identifiziert. Kein vollständiger historischer Dokumentenbestand gesichert, keine vollständigen Zitationsaudits durchgeführt. Abdeckung je Bestand anhand des Findbuchs zählen und fehlende Akten ausdrücklich markieren. Keine privaten Daten oder Fremdscans veröffentlicht. [Bisheriges Evidenzaudit](HISTORISCHES_WISSEN_LEITLINIEN_EVIDENZAUDIT.md) und [Historische Verantwortung](HISTORISCHE_VERANTWORTUNG.md).
+
+
+## Verifizierter Quellenbestand
+[Bestandsregister und Zitationsketten](NS_FORSCHUNG_BESTANDSREGISTER.md) – archivisches Soll, verifizierte Downloads und erste belegte historische Verweisbeziehungen.
