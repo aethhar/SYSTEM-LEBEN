@@ -2,7 +2,9 @@ cff-version: 1.2.0
 message: "Bitte die verwendete Version dieses Archivs sowie die jeweiligen Originalquellen zitieren."
 title: "SYSTEM LEBEN – Forschungsarchiv"
 authors:
-  - name: "SYSTEM LEBEN (aethhar)"
+  - family-names: "Geßner"
+    given-names: "Janine"
+    orcid: "https://orcid.org/0009-0000-0017-552X"
 date-released: 2026-12-17
 repository-code: "https://github.com/aethhar/SYSTEM-LEBEN"
 type: dataset

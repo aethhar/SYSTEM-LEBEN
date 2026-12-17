@@ -2,6 +2,10 @@
 
 Offenes Forschungsarchiv zu Umwelt, Gesundheit, Biodiversität und überprüfbarer Wirksamkeit von Schutzmaßnahmen. Eigeninitiierte Untersuchung; keine behördliche, medizinische oder rechtliche Begutachtung.
 
+## Urheberschaft und Zitierweise
+
+Initiatorin und Herausgeberin des Forschungsarchivs: Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-552X). Zusammenstellung und technische Auswertung mit KI-Unterstützung. Die Urheberschaft der Originaldaten verbleibt bei den jeweiligen Quellenautoren (siehe DATA_SOURCES.csv). Zitierinformationen: [CITATION.cff](CITATION.cff).
+
 ## Daten herunterladen
 
 - [NRW Staubdeposition 1996–2024: 29 unveränderte Excel-Originale](data/original/nrw-deposition/)
