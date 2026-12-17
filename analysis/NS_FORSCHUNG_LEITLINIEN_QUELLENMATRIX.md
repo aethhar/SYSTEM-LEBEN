@@ -60,3 +60,34 @@ Forschungsziel: historische Kenntnis, aktuelle toxikologische Evidenz, anerkannt
 - WIRKUNG: Exposition, klinische Endpunkte, Lebensqualität, Arbeitsfähigkeit und Kosten mit geeigneten Vergleichsgruppen auswerten. Kein Nachweis absichtlicher Verschleierung oder heutiger institutioneller Kontinuität aus historischen Analogien.
 - Reproduzierbarkeit: Fundstellen oben verlinkt; Volltexte und Originalscans noch nicht vollständig lokal gesichert. Weiterveröffentlichung fremder PDFs nur mit geklärten Rechten. Suchprotokoll, Ein-/Ausschlussregeln, Dubletten, Studienqualität, Finanzierung und negative Befunde ergänzen. Historische Metall-spezifische Aktenlücke ausdrücklich offen (keine belegte Vollständigkeit).
 
+
+
+## Bibliografische Nachweise, Originalakten und Personenregister (17.12.2026)
+
+### Originaldateien
+- [NMT, Green Series, Band II](../data/original/historical/NMT_Medical_Case_Vol_II_LOC.pdf), US Government Printing Office, amtlicher publizierter Prozessbestand; Urteil Ärzteprozess ab gedruckter S.171, zulässige medizinische Versuche S.181, Genzken S.217, Mrugowsky S.241. [Library of Congress, Signatur 2011525364_NT_war-criminals_Vol-II](https://www.loc.gov/item/2011525364_NT_war-criminals_Vol-II/). Credit: Law Library of Congress, Military Legal Resources. [Rechtehinweis](https://www.loc.gov/collections/military-legal-resources/about-this-collection/rights-and-access/): keine bekannten Einschränkungen; eingebettete Fremdwerke ggf. gesondert beurteilen. SHA256: 9728de1c12428129d0a893e3ddfdfa0fc5eaff0970a5cea5cc9c70e92418bdd5. Amtliche Edition, kein vollständiger ungekürzter Aktenbestand.
+- [ATSDR, Toxicological Profile for Mercury, Oktober 2024, Kapitel 3](../data/original/toxicology/ATSDR_Mercury_2024_Chapter3.pdf), Agency for Toxic Substances and Disease Registry, U.S. Department of Health and Human Services. [Original](https://www.atsdr.cdc.gov/ToxProfiles/tp46-c3.pdf), [Gesamtprofil](https://www.atsdr.cdc.gov/toxprofiles/tp46.pdf), [CDC/ATSDR Nutzungsregeln](https://www.cdc.gov/other/agencymaterials.html). US-Behördenpublikation, ggf. abweichende Rechte an Drittmaterial beachten; keine behördliche Billigung dieses Projekts. SHA256: e350f3507bfad307035c9d707f8ddc8d13eb5bc9cc55b75ff749a81ce51509ac.
+
+### Personen und belegte Beziehungen
+| Person/Institution | Rolle und Fundstelle | Belegstatus |
+|---|---|---|
+| Erwin Ding (alias Schuler, Ding-Schuler) | [NO-265, Tagebuch Buchenwald, 1941–1945, Harvard Dokument 1547](https://nuremberg.law.harvard.edu/documents/1547-work-journal-of-the-typhus) | Historische Originalakte und Archivbeschreibung; Scanabgleich noch offen |
+| Heinrich Himmler, Ernst-Robert Grawitz, Karl Genzken, Joachim Mrugowsky, Erwin Ding | [NMT 1 Urteil, Harvard seq 11581](https://nuremberg.law.harvard.edu/transcripts/1-transcript-for-nmt-1-medical-case?seq=11581) | Befehlshierarchie laut Urteil; Genzken und Mrugowsky verurteilt, Verantwortlichkeiten individuell zu lesen |
+| Ludwig Fleck; Eugen Kogon | [NMT 1, seq 1382](https://nuremberg.law.harvard.edu/transcripts/1-transcript-fornmt-1-medical-case?seq=1382) | Inhaftierte Wissenschaftler/Zeugen bzw. Überlebende; nicht als freiwillige Mitverantwortliche einstufen |
+| Siegfried Handloser, Leonardo Conti, Behringwerke/I.G. Farben, Ding | [NMT 6, seq 197](https://nuremberg.law.harvard.edu/transcripts/9-transcript-for-nmt-6-i-g-farben-case?seq=197) | Anklagevortrag zur Impfstoffforschung; getrennt vom individuellen Urteil prüfen |
+| I.G. Farben | [NMT 6, Green Series Bände VII und VIII, LoC Gesamtausgabe](https://www.loc.gov/item/2011525364/) | Amtliche Prozessedition; individuelle Urteile und Unternehmensnachfolge noch abzugleichen |
+| Geseker Zementbetriebe | [Historische Verantwortung](HISTORISCHE_VERANTWORTUNG.md), ZCH-01; Arolsen Signatur 2.2.0.1 / 82413817 | Zwangsarbeit und lokale Industriegeschichte; kein belegter direkter Zusammenhang mit Menschenversuchen |
+
+### Wissenschaftliche Bibliografie
+| Autorenschaft / Jahr | Publikation, Identifikator | Zugangsstatus |
+|---|---|---|
+| Flanagan PR, McLellan JS, Haist J, Cherian MG, Chamberlain MJ, Valberg LS (1978) | Increased dietary cadmium absorption in mice and human subjects with iron deficiency. Gastroenterology. [DOI 10.1016/0016-5085(78)90138-5](https://doi.org/10.1016/0016-5085(78)90138-5); [PMID 640339](https://pubmed.ncbi.nlm.nih.gov/640339/) | Bibliografisch geprüft; Volltextrechte offen |
+| Flanagan PR et al. (1978) | Measurement of dietary cadmium absorption in humans. [DOI 10.1080/15287397809529650](https://doi.org/10.1080/15287397809529650) | Ergänzende Stoffbilanzstudie; Volltextrechte offen |
+| Roberto Gwiazda, Carla Campbell, Donald Smith (2005) | A noninvasive isotopic approach to estimate the bone lead contribution to blood in children. Environmental Health Perspectives 113:104–110. [DOI 10.1289/ehp.7241](https://doi.org/10.1289/ehp.7241); [PMC1253718](https://pmc.ncbi.nlm.nih.gov/articles/PMC1253718/) | Volltext verlinkt; kein erneuter Upload ohne Rechteprüfung |
+| Karl-Christian Nordby et al. (2016) | Thoracic dust exposure is associated with lung function decline in cement production workers. ERJ 48:331–339. [DOI 10.1183/13993003.02061-2015](https://doi.org/10.1183/13993003.02061-2015); [PMID 27103386](https://pubmed.ncbi.nlm.nih.gov/27103386/) | Volltext frei zugänglich; CC BY-NC 4.0, Originaldownload noch offen |
+| Anne Kristin Møller Fell, Karl Christian Nordby (2017) | Association between exposure in the cement production industry and non-malignant respiratory effects: a systematic review. BMJ Open 7:e012381. [DOI 10.1136/bmjopen-2016-012381](https://doi.org/10.1136/bmjopen-2016-012381) | Volltext verlinkt |
+| American College of Medical Toxicology (2017) | ACMT Recommends Against Use of Post-Chelator Challenge Urinary Metal Testing. J Med Toxicol 13:352–354. [DOI 10.1007/s13181-017-0624-6](https://doi.org/10.1007/s13181-017-0624-6) | Volltext verlinkt |
+| WHO (2021) | WHO guideline for clinical management of exposure to lead. [ISBN 9789240037045](https://www.who.int/publications/i/item/9789240037045) | Leitlinie, Rechteprüfung vor Upload |
+| European Environment Agency (2024) | The costs to health and the environment from industrial air pollution in Europe – 2024 update. [DOI 10.2800/957087](https://doi.org/10.2800/957087), ISBN 978-92-9480-623-9 | Modellierte externe Schäden; keine direkte individuelle Schadenszuordnung |
+
+Finanzierungs- und Interessenerklärungen, sämtliche Mitautoren, konkrete Folgezitationen und fehlende Originale sind noch systematisch zu ergänzen. Verlinkte Quellen sind nicht automatisch lokal archiviert. Kein Vollständigkeitsanspruch. Historische Akten und moderne toxikologische Studien werden getrennt beurteilt; keine ungeprüfte Übertragung von NS-Versuchsdaten in heutige Medizin.
