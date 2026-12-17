@@ -12,6 +12,9 @@ Die zentrale Frage lautet: **Wo und warum gehen auf dem Weg vom wissenschaftlich
 
 Das gemeinsame Prinzip ist SOLL – IST – WIRKUNG – KONTROLLE – KORREKTUR, über den gesamten Lebenszyklus einer Maßnahme. Die nachfolgenden Datensätze bilden erste Belegbausteine, nicht den gesamten Forschungsstand.
 
+
+**[Historische Verantwortung — Menschenversuche, Reichsbahn, Zementindustrie und Nummernregister](analysis/HISTORISCHE_VERANTWORTUNG.md)**: Quellenregister mit Originaldigitalisaten, Archivsignaturen, belegten Verflechtungen und offenen Einzelfallnachweisen.
+
 ## Urheberschaft und Zitierweise
 
 Initiatorin und Herausgeberin des Forschungsarchivs: Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-552X). Zusammenstellung und technische Auswertung mit KI-Unterstützung. Die Urheberschaft der Originaldaten verbleibt bei den jeweiligen Quellenautoren (siehe DATA_SOURCES.csv). Zitierinformationen: [CITATION.cff](CITATION.cff).
