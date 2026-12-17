@@ -17,6 +17,8 @@ Das gemeinsame Prinzip ist SOLL – IST – WIRKUNG – KONTROLLE – KORREKTUR,
 
 **[Korrespondenzregister – Anfragen, Antworten und offene Nachweise](correspondence/README.md)**
 
+**[Forschungsethik, Eigentum, institutionelle Verantwortung und Transparenz](analysis/FORSCHUNGSETHIK_RECHTE_TRANSPARENZ.md)** – ergänzende Forschungsfragen zu I.G. Farben, medizinischer Dokumentation, Rotem und Grünem Kreuz, Vermögensentzug und Kontrollmechanismen.
+
 ## Urheberschaft und Zitierweise
 
 Initiatorin und Herausgeberin des Forschungsarchivs: Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-552X). Zusammenstellung und technische Auswertung mit KI-Unterstützung. Die Urheberschaft der Originaldaten verbleibt bei den jeweiligen Quellenautoren (siehe DATA_SOURCES.csv). Zitierinformationen: [CITATION.cff](CITATION.cff).
