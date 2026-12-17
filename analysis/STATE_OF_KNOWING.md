@@ -30,6 +30,9 @@ Die Sammlung ist kein Selbstzweck. Sie untersucht, ob vorhandenes Wissen über G
 | SL-11 | Historische Verantwortung ↔ heutige Strukturen | Frühere Recherche zu Zwangsarbeit im Raum Geseke und Industriearchiven; Arolsen Archives und zuständige öffentliche Archive als Rechercheanker. Historische Opferzahlen, konkrete Täterschaft und Kontinuitätsbehauptungen nur mit Originalakten. | Archivsignaturen im nichtöffentlichen Arbeitsbestand verifizieren, Quellenkritik, Zeitachsen, Eigentums- und Institutionsgeschichte, dokumentierte Wiedergutmachung. |
 | SL-12 | Biodiversität ↔ Schutzprogramme ↔ Finanzierung ↔ Wirkung | Hallmann et al. 2017 (DOI 10.1371/journal.pone.0185809), Schwebfliegen-Daten im Repository; frühere Soll-Ist-Arbeit. | Vergleichbare Langzeitmessungen, Programmausgaben/Empfänger, konkrete Maßnahmen, Vergleichsflächen, zeitliche Wirkung; keine monokausale Erklärung aus Einzelstudien. |
 
+
+**[Historische Verantwortung — Menschenversuche, Reichsbahn, Zementindustrie und Nummernregister](HISTORISCHE_VERANTWORTUNG.md)**: Quellenregister mit Originaldigitalisaten, Archivsignaturen, belegten Verflechtungen und offenen Einzelfallnachweisen.
+
 ## Erkenntnisstatus und Publikationsregeln
 Jede Verbindung erhält getrennte Angaben zu Quelle und Version, Ort, Zeitraum, Population/Anlage, Messmethode, Einheit, Bezug, Dosis und Dauer, Unsicherheit, alternativen Erklärungen, Rechtsstand sowie verantwortlicher Stelle. Kategorien: **belegt** (direkte Quelle für genau diese Aussage), **gestützt** (wissenschaftliche Evidenz mit Grenzen), **Hypothese** (prüfbar, noch nicht nachgewiesen), **offen** (Daten fehlen), **widerlegt/korrigiert** (Gegenbeleg). Ein fehlender Wert ist nicht null. Eine Messwertüberschreitung ist nicht automatisch ein unabhängiger Störfall, ein Rechtsverstoß oder der Nachweis einer individuellen Erkrankung.
 
