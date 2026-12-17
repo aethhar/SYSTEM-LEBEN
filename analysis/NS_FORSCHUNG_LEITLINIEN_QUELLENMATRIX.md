@@ -34,3 +34,29 @@ Themenindex und oben verlinkte aktuelle Quellenanker identifiziert. Kein vollst�
 
 ## Verifizierter Quellenbestand
 [Bestandsregister und Zitationsketten](NS_FORSCHUNG_BESTANDSREGISTER.md) – archivisches Soll, verifizierte Downloads und erste belegte historische Verweisbeziehungen.
+
+
+## Metalltoxikologie – vertiefter Quellenpfad (17.12.2026)
+
+Forschungsziel: historische Kenntnis, aktuelle toxikologische Evidenz, anerkannte Diagnostik und Behandlung sowie tatsächlichen Versorgungszugang nachvollziehbar gegenüberstellen. Keine personenbezogenen Befunde. Historische Verbrechensakten belegen Verbrechen, nicht automatisch wissenschaftlich valide Ergebnisse. Eine Übernahme historischer Daten in heutige Leitlinien ist jeweils separat über Zitationen zu belegen.
+
+| ID | Jahr / Quellentyp | Originalfundstelle | Erkenntnis und Beleggrenze |
+|---|---|---|---|
+| MET-01 | 1943–1944 / historisches Dokument | [NO-265, Ding-Tagebuch](https://nuremberg.law.harvard.edu/documents/1547-work-journal-of-the-typhus) | Originalaktenpfad zu NS-Medizinverbrechen in Buchenwald; kein Nachweis eines spezifischen Programms zu Hg, Cd oder Pb. |
+| MET-02 | 1946–1947 / Prozessakten | [NMT 1, Giftversuche, Beweisverweise NO-201 und NO-265](https://nuremberg.law.harvard.edu/transcripts/1?seq=1311) | Dokumentierte Giftversuche; genaue Substanzidentitäten und Aktenherkunft separat prüfen, keine Gleichsetzung mit heutiger Umweltmedizin. |
+| MET-03 | 1947 / Urteil | [NMT 1, Abschnitt Poison Experiments](https://nuremberg.law.harvard.edu/transcripts/1?seq=11626) | Gerichtliche Einordnung verbrecherischer Versuche. Keine therapeutische Empfehlung. |
+| MET-04 | 1978 / Humanstudie, Flanagan et al. | [PMID 640339](https://pubmed.ncbi.nlm.nih.gov/640339/) | Mittlere Cadmiumaufnahme aus Testmahlzeit: 8,9 % bei niedrigen Eisenspeichern (n=10), 2,3 % bei normalen Speichern (n=12). Verhältnis rund 3,87; kein individueller Umrechnungsfaktor. |
+| MET-05 | 2005 / Humanstudie, Gwiazda et al. | [DOI 10.1289/ehp.7241](https://doi.org/10.1289/ehp.7241), [PMID 15626656](https://pubmed.ncbi.nlm.nih.gov/15626656/) | Vergleich von Bleiisotopen in Blut und fünftägigen Stuhlproben vor und nach Sanierung. Forschungsansatz zur Quellenzuordnung; kein allgemeiner klinischer Standard für sämtliche Metalle. |
+| MET-06 | 2017 / Fachgesellschaft | [ACMT: Post-Chelator Challenge Urinary Metal Testing](https://pmc.ncbi.nlm.nih.gov/articles/PMC5711755/) | Provozierte Urinwerte sind nicht als allgemeines diagnostisches Maß validiert und rechtfertigen nicht allein weitere Chelattherapie. |
+| MET-07 | 2021 / WHO-Leitlinie | [WHO guideline for clinical management of exposure to lead](https://www.who.int/publications/i/item/9789240037045) | Anerkannte Prävention, Diagnostik und Behandlung von Bleiexposition; indikationsabhängige Therapie nach klinischem Befund und Blutblei. |
+| MET-08 | 2024 / ATSDR-Toxikologie | [Toxicological Profile for Mercury, Kapitel 3](https://www.atsdr.cdc.gov/ToxProfiles/tp46-c3.pdf) | Ausscheidung und Biomarker hängen von Hg-Spezies und Expositionsweg ab. Urin besonders für anorganisches Hg bzw. elementaren Hg-Dampf relevant. |
+| MET-09 | laufend / UBA | [Human-Biomonitoring](https://www.umweltbundesamt.de/themen/gesundheit/belastung-des-menschen-ermitteln/human-biomonitoring), [Quecksilber](https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/chemische-stoffe/haeufige-fragen-zu-quecksilber) | Amtliche Biomonitoring-Grundlagen; Umwelt-, Lebensmittel- und Humanmessung ergänzen sich. |
+| MET-10 | 2026 / BfR | [MEAL-Studie zu Cadmium in Lebensmitteln](https://www.bfr.bund.de/stellungnahme/bfr-meal-studie-zu-cadmium-in-lebensmitteln) | Lebensmittel als relevante Expositionsmatrix; keine Aussage zur individuellen Exposition ohne weitere Messungen. |
+
+### SOLL–IST–WIRKUNG: überprüfbare Fragestellungen
+- SOLL: stoffformspezifische Expositionsanamnese, geeignete unprovozierte Biomarker, korrekte Einheiten und Referenzen; bei Bedarf organbezogene Diagnostik und fachtoxikologische Indikationsprüfung.
+- IST (Literatur): Verfahren und Behandlungsleitlinien existieren. Nicht jede Metallform hat denselben Biomarker oder dieselbe Therapie. Fehlende Stuhluntersuchung allein belegt keine Fehlversorgung; für definierte Quellen- und Bilanzfragen existieren Forschungsanwendungen.
+- IST (Versorgung): Zugang, Wartezeiten, Indikationen, tatsächlich erbrachte Diagnostik und Befundrückgabe sind noch anhand repräsentativer Daten zu messen. Abrechnungspositionen nicht mit Messergebnissen verwechseln.
+- WIRKUNG: Exposition, klinische Endpunkte, Lebensqualität, Arbeitsfähigkeit und Kosten mit geeigneten Vergleichsgruppen auswerten. Kein Nachweis absichtlicher Verschleierung oder heutiger institutioneller Kontinuität aus historischen Analogien.
+- Reproduzierbarkeit: Fundstellen oben verlinkt; Volltexte und Originalscans noch nicht vollständig lokal gesichert. Weiterveröffentlichung fremder PDFs nur mit geklärten Rechten. Suchprotokoll, Ein-/Ausschlussregeln, Dubletten, Studienqualität, Finanzierung und negative Befunde ergänzen. Historische Metall-spezifische Aktenlücke ausdrücklich offen (keine belegte Vollständigkeit).
+
