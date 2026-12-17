@@ -1,0 +1,64 @@
+
+model{
+
+#############################################################################
+# PART 1. Modeling Abundance
+
+## FIT TO DATA
+for( i in 1:nrecs){ # loop over the number of pots
+NI[i] ~ dpois(Y[i])# total abundance
+Y[i] <- sum(y[index1[i]:index2[i]])# Expected abundance as sum of daily expected values
+
+}
+
+for(i in 1:nrecs){
+ # daily proprtionsof total abundance 
+ p[index1[i]:index2[i]]<-  y[index1[i]:index2[i]]/Y[i]
+ 
+ for(j in 1:K){
+a[index1[i]:index2[i],j]~ dmulti(p[index1[i]:index2[i]],n[i,j])
+ }
+ 
+ for(t in 1:l[i]){ 
+   for(j in 1:K){
+z[index1[i]+t-1,j]<- dinterval(a[index1[i]+t-1,j],0)# 1 if >0 , 0 otherwise
+z1[index1[i]+t-1,j]<- dinterval(a[index1[i]+t-1,j],1)# 1 if >1 , 0 otherwise
+z2[index1[i]+t-1,j]<- dinterval(a[index1[i]+t-1,j],2)   # 1 if >2 , 0 otherwise
+ } 
+ N[index1[i]+t-1]<- sum(a[index1[i]+t-1,1:K]) # Abundance
+ S[index1[i]+t-1]<- sum(z[index1[i]+t-1,1:K])# richness
+ f1[index1[i]+t-1]<- S[index1[i]+t-1]-sum(z1[index1[i]+t-1,1:K])# singletons
+ f2[index1[i]+t-1]<- S[index1[i]+t-1]-f1[index1[i]+t-1]-sum(z2[index1[i]+t-1,1:K]) # doubletons
+ S.chao[index1[i]+t-1]<- S[index1[i]+t-1] + f1[index1[i]+t-1] *( f1[index1[i]+t-1] -1)/( f2[index1[i]+t-1] +1)/2
+ 
+ # Proportion at each day
+ q[index1[i]+t-1,1:K]<- a[index1[i]+t-1,1:K]/max(1,N[index1[i]+t-1])
+ # Entropy 
+ 
+ q2[index1[i]+t-1,1:K] <- (1-z[index1[i]+t-1,1:K]) + q[index1[i]+t-1,1:K]# (1-present) + proprtion
+ H[index1[i]+t-1] <-  -sum(q2[index1[i]+t-1,1:K]*log(q2[index1[i]+t-1,1:K]))  
+ }
+} # end for i 1:nrecs
+
+##########################################################################################
+## LATENT MEAN
+for(i in 1:ndaily){ # loop over time
+log(y[i]) <- int + # global intercept
+log.lambda*year[i]  + # overall decline 
+(1-year[i])*(c[1]*daynr[i] +c[2]*daynr2[i])+# day number 1989
+year[i]*(c[3]*daynr[i] +c[4]*daynr2[i])+# day number 2014
+d[1]*temp[i] +d[2]*prec[i]+d[3]*wind[i] +
+b[plot[i]]#  location effects
+}
+
+# PRIORS for fixed part
+int~  dunif(-2,7) # Intercept
+log.lambda~ dnorm(0,.01) # annual rate of population change 
+for( i in 1:4) { c[i] ~ dnorm(0,.01)  } # day number effects
+for( i in 1:3) { d[i] ~ dnorm(0,.01)  } # weather effects
+# PRIORS for Random effects
+b[1]<-0
+for(i in 2:nrandom){
+b[i] ~ dnorm(0,01)
+}
+} 

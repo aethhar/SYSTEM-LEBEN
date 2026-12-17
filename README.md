@@ -10,6 +10,7 @@ Initiatorin und Herausgeberin des Forschungsarchivs: Janine Geßner · [ORCID 00
 
 - [NRW Staubdeposition 1996–2024: 29 unveränderte Excel-Originale](data/original/nrw-deposition/)
 - [Hallmann et al. 2017: drei unveränderte Supplement-Dateien](data/original/hallmann-2017/)
+- [Schwebfliegen im Wahnbachtal: sechs Originaldateien zu 1989 und 2014](data/original/hallmann-hoverflies-2020/) (Zenodo, 2020)
 - [NRW: vorhandene Auswertungen 2019–2024](data/derived/nrw-deposition/)
 - [Quellen, Nutzungsrechte, Prüfsummen](DATA_SOURCES.csv)
 - [SHA-256](SHA256SUMS.txt)
