@@ -18,6 +18,10 @@ Initiatorin und Herausgeberin des Forschungsarchivs: Janine Geßner · [ORCID 00
 
 Alle Dateien sind auch über Code → Download ZIP gemeinsam abrufbar. Die Originaldaten wurden nicht umgeschrieben. Die Auswertungsdateien sind davon getrennt.
 
+## Vergleich: SOLL – IST – WIRKUNG
+
+[Erster systemübergreifender Vergleich und Prüfraster](analysis/SOLL_IST_WIRKUNG.md): historische Ausgangslage, Schutzauftrag, Finanzierung, Umsetzung und messbare Wirkung.
+
 ## Quellen und Beleggrenzen
 
 Hallmann et al. (2017), PLOS ONE, DOI [10.1371/journal.pone.0185809](https://doi.org/10.1371/journal.pone.0185809), Creative Commons Attribution License. Die Dateien S003–S005 sind Supplemente der Originalstudie. NRW: LANUK NRW, OpenGeodata NRW, Datenlizenz Deutschland Zero 2.0. Quellen und individuelle Hashes stehen im Datenregister.
