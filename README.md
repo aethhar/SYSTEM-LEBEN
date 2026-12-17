@@ -2,6 +2,16 @@
 
 Offenes Forschungsarchiv zu Umwelt, Gesundheit, Biodiversität und überprüfbarer Wirksamkeit von Schutzmaßnahmen. Eigeninitiierte Untersuchung; keine behördliche, medizinische oder rechtliche Begutachtung.
 
+## Forschungsziel: Warum SYSTEM LEBEN?
+
+SYSTEM LEBEN untersucht nicht nur einzelne Umweltmesswerte, sondern die gesamte Wirkungskette zwischen vorhandenem Wissen, industriellen Stoffströmen, Umweltbelastung, Gesundheit und Entwicklung, wirtschaftlichen Interessen, institutioneller Verantwortung und tatsächlicher Schutzwirkung.
+
+Die zentrale Frage lautet: **Wo und warum gehen auf dem Weg vom wissenschaftlichen Wissen über gesetzliche Vorgaben, Finanzierung und Umsetzung bis zur messbaren Wirkung notwendige Informationen oder Schutzmaßnahmen verloren?** Historische Verantwortung, mögliche Interessenkonflikte und diagnostische Lücken werden als konkrete, überprüfbare Forschungsfragen bearbeitet. Die Untersuchung trennt nachgewiesene Zusammenhänge von Hypothesen und berücksichtigt Gegenbelege.
+
+**[STATE OF KNOWING — Forschungsprogramm, Systemkarte und 12 miteinander verbundene Untersuchungsfelder](analysis/STATE_OF_KNOWING.md)**
+
+Das gemeinsame Prinzip ist SOLL – IST – WIRKUNG – KONTROLLE – KORREKTUR, über den gesamten Lebenszyklus einer Maßnahme. Die nachfolgenden Datensätze bilden erste Belegbausteine, nicht den gesamten Forschungsstand.
+
 ## Urheberschaft und Zitierweise
 
 Initiatorin und Herausgeberin des Forschungsarchivs: Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-552X). Zusammenstellung und technische Auswertung mit KI-Unterstützung. Die Urheberschaft der Originaldaten verbleibt bei den jeweiligen Quellenautoren (siehe DATA_SOURCES.csv). Zitierinformationen: [CITATION.cff](CITATION.cff).
