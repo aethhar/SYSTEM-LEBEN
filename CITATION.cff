@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Bitte die verwendete Version dieses Archivs sowie die jeweiligen Originalquellen zitieren."
+title: "SYSTEM LEBEN – Forschungsarchiv"
+authors:
+  - name: "SYSTEM LEBEN (aethhar)"
+date-released: 2026-12-17
+repository-code: "https://github.com/aethhar/SYSTEM-LEBEN"
+type: dataset

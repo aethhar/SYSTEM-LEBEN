@@ -1,0 +1,33 @@
+# SYSTEM LEBEN — ACT IN THE BEST INTEREST OF LIFE
+
+Offenes Forschungsarchiv zu Umwelt, Gesundheit, Biodiversität und überprüfbarer Wirksamkeit von Schutzmaßnahmen. Eigeninitiierte Untersuchung; keine behördliche, medizinische oder rechtliche Begutachtung.
+
+## Daten herunterladen
+
+- [NRW Staubdeposition 1996–2024: 29 unveränderte Excel-Originale](data/original/nrw-deposition/)
+- [Hallmann et al. 2017: drei unveränderte Supplement-Dateien](data/original/hallmann-2017/)
+- [NRW: vorhandene Auswertungen 2019–2024](data/derived/nrw-deposition/)
+- [Quellen, Nutzungsrechte, Prüfsummen](DATA_SOURCES.csv)
+- [SHA-256](SHA256SUMS.txt)
+- [Methoden und Rechenweg](methods/)
+
+Alle Dateien sind auch über Code → Download ZIP gemeinsam abrufbar. Die Originaldaten wurden nicht umgeschrieben. Die Auswertungsdateien sind davon getrennt.
+
+## Quellen und Beleggrenzen
+
+Hallmann et al. (2017), PLOS ONE, DOI [10.1371/journal.pone.0185809](https://doi.org/10.1371/journal.pone.0185809), Creative Commons Attribution License. Die Dateien S003–S005 sind Supplemente der Originalstudie. NRW: LANUK NRW, OpenGeodata NRW, Datenlizenz Deutschland Zero 2.0. Quellen und individuelle Hashes stehen im Datenregister.
+
+Die Messreihen erlauben keine unmittelbare Ableitung individueller Krankheitsursachen oder die Feststellung von Rechtsverstößen. Fehlende Werte sind nicht gleich Null. Stationswechsel, Messverfahren, Grenzwertbezug und Exposition müssen gesondert geprüft werden.
+
+## Reproduktion
+
+Python 3, Standardbibliothek: im Repository-Wurzelverzeichnis:
+
+    python3 methods/nrw_standortpanel.py > panel_recomputed.csv
+    shasum -a 256 -c SHA256SUMS.txt
+
+Das Standortpanel verwendet nur ortsstabile Stationen und vollständige Reihen je Stoff 2019–2024. Die Parser- und Panel-Dateien wurden für portable Pfade angepasst. Nicht alle archivierten Auswertungen werden durch dieses eine Skript erzeugt.
+
+## Umfang und Rechte
+
+Erster Teilbestand, Stand 17.12.2026. Weitere Themen: industrielle Emissionen, Wasser, Gesundheit und Entwicklung, historische Verantwortung, Finanzströme und Kontrollmechanismen. Weitere Daten werden nach Herkunfts-, Rechte- und Datenschutzprüfung ergänzt. Private Unterlagen, nicht freigegebene Korrespondenz und Dokumente mit ungeklärter Weitergabeberechtigung bleiben außerhalb dieses Archivs. Die Lizenzen der Drittquellen bleiben unverändert. Für eigene Auswertungen ist eine allgemeine Nachnutzungslizenz noch nicht festgelegt. Bitte Quelle und Version nennen.
