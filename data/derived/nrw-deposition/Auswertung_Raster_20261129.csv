@@ -1,0 +1,6 @@
+Parameter;Vorher;Nachher;Einheit;Aenderung_Prozent;Hinweis
+Rasterweite;8;11;km;37.5;Rhein-Ruhr 1996
+Rasterflaeche;64;121;km2;89.0625;theoretisch
+Relative Rasterdichte;100;52.89256;Prozent;-47.10744;theoretisch keine reale Stationszahl
+TEMES ortsfest;76;;Stationen;;historischer Endausbau
+LUQS Basis;;54;Stationen;;Stand 2019 andere Netzdefinition
