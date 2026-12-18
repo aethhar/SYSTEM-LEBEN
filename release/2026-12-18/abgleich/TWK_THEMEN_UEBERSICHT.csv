@@ -1,0 +1,37 @@
+Suchklasse,Protokolle mit Treffer (von 55),Texttreffer,Regex,Dokumentnummern
+PFAS,24,220,\bPFAS\b|\bPFOA\b|\bPFOS\b|per[- ]?und polyfluor,002 003 004 005 006 007 008 009 010 011 012 013 014 015 016 017 018 019 020 021 023 024 035 056
+Chrom,11,38,\bchrom(?:at|ium|\(vi\)|\s*vi)?\b,007 012 014 027 036 037 038 042 043 044 047
+Blei,8,18,\bblei(?:gehalt|werte?|belastung|leitungen?|rohre?)?\b,005 008 016 022 025 026 041 043
+Nickel,4,5,\bnickel\b,025 026 041 043
+Quecksilber,0,0,\bquecksilber\b,
+Cadmium,1,1,\bcadmium\b,036
+Arsen,5,13,\barsen\b,016 027 036 038 041
+Aluminium,1,1,\baluminium\b,042
+Kupfer,4,5,\bkupfer\b,025 026 041 043
+Uran,1,2,\buran\b,046
+Antimon,0,0,\bantimon\b,
+Bor,0,0,\bbor\b,
+Selen,0,0,\bselen\b,
+Mangan,1,1,\bmangan\b,036
+Eisen,1,1,\beisen\b,005
+Nitrat,4,4,\bnitrat\b,008 009 021 036
+Nitrit,0,0,\bnitrit\b,
+Fluorid,0,0,\bfluorid\b,
+Bromat,0,0,\bbromat\b,
+Chlorat/Chlorit,5,17,\bchlorat\b|\bchlorit\b,006 009 010 029 030
+Pestizide/PSM,12,29,\bpestizid\w*|pflanzenschutzmittel|\bPSM\b,003 004 005 006 007 008 009 011 017 018 022 029
+Metaboliten,11,31,\bmetabolit\w*,003 005 006 007 008 009 011 012 028 029 056
+Arzneimittel,3,17,\barzneimittel\w*|\bpharmaka\b,027 041 056
+Mikroplastik,4,7,\bmikroplastik\b|\bnanoplastik\b,018 019 022 026
+Legionellen,37,118,\blegionell\w*,002 003 004 005 006 008 009 011 012 013 014 015 016 020 021 022 024 025 026 027 028 029 030 031 033 035 039 040 042 044 045 047 048 049 050 051 052
+Mikrobiologie,43,101,\bmikrobiolog\w*,002 003 004 005 006 007 008 009 011 012 013 014 015 016 020 021 022 024 026 027 028 029 030 031 032 033 035 038 039 040 041 043 044 045 046 047 048 049 051 052 054 055 056
+Desinfektion,47,86,\bdesinfekt\w*,002 005 006 009 010 011 012 014 015 016 020 021 022 023 024 025 026 027 028 029 030 031 032 033 034 035 036 037 038 039 040 041 042 043 044 045 046 047 048 049 050 051 052 053 054 055 056
+Aufbereitungsstoffe,47,74,\baufbereitungsstoff\w*,002 005 008 009 010 012 013 014 015 016 017 020 021 022 023 024 025 026 027 028 029 030 031 032 033 034 035 036 037 038 039 040 041 042 043 044 045 046 047 048 049 050 051 052 053 054 056
+Materialien,14,37,materialien|werkstoff\w*,002 008 010 013 021 022 023 025 026 039 041 044 046 052
+Calcitlösekapazität,2,6,calcitlösekapazität,002 004
+Nachweis-/Bestimmungsgrenze,4,4,nachweisgrenze|bestimmungsgrenze|nachweisgrenzen|bestimmungsgrenzen,020 044 046 047
+Non-Target,1,1,non[ -]?target,027
+Risikobewertung,30,57,risikobewertung|risikoabschätzung|risikomanagement,002 003 004 005 006 007 008 009 011 012 016 020 021 023 026 033 034 035 036 037 038 039 041 042 043 044 045 046 052 055
+Grenzwert,21,60,grenzwert\w*,005 006 008 010 012 014 018 020 021 023 027 032 034 036 039 041 042 043 044 046 053
+Monitoring,6,6,\bmonitoring\b,002 016 018 020 022 042
+Mischung/Gemisch,2,3,\bgemisch\w*|\bmischung\w*,021 024

@@ -4,6 +4,8 @@
 
 Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-552X) · Stand 18.12.2026
 
+**[Vollständigkeitsabgleich: 1.015 Archivdateien, 56 TWK-Originalquellen und 963 Fundstellen](release/2026-12-18/abgleich/VOLLSTAENDIGKEITSABGLEICH.md)** — Quelldatei, Bearbeitungsstatus und öffentliche Bereitstellung getrennt überprüfbar.
+
 **[Forschungsrelease V38 – Gesamtsynthese](release/2026-12-18/SYSTEM_LEBEN_Gesamtsynthese_V38.md)** · [Belegregister (50 Prüffragen)](release/2026-12-18/BELEGREGISTER.csv)
 
 **Intention → Ursache/Mittel → Wirkung → unabhängige Kontrolle → Korrektur.** Das zentrale Paradox: Eine erfüllte Kennzahl oder eine getätigte Ausgabe beweist noch keine tatsächliche Verbesserung. Maßstab ist das Leben: Gesundheit, Regeneration, Umwelt, Selbstbestimmung und nachvollziehbare Gerechtigkeit.
