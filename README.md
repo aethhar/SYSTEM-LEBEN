@@ -8,6 +8,34 @@ Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-5
 
 SYSTEM LEBEN untersucht, wie industrielle Produktion, staatliche Kontrolle, Umweltbelastung und die Verteilung von Folgekosten zusammenhängen. Die folgenden Vergleiche zeigen überprüfbare Größenordnungen; sie sind keine Behauptung, dass alle Befunde dieselbe Ursache haben.
 
+### Informationsfreiheit und demokratische Kontrolle | 2025–2026
+
+**Konkretes Spannungsfeld:** Im Koalitionsvertrag 2025 wurde nach Darstellung des offenen Briefs eine Reform des IFG zum Nutzen von Bürgern und Verwaltung vereinbart. Am 7. Juli 2026 wandten sich **139 Organisationen** gegen die inzwischen angekündigten Einschränkungen. Der Brief nennt als Verantwortliche für die Pläne Union, SPD und den Koalitionsausschuss. Er richtet sich an die Bundesregierung, das Bundesinnenministerium und den Innenausschuss des Bundestages.
+
+| SOLL – Kontrollrecht und Ziel | Angekündigter IST-Stand laut offenem Brief (07.07.2026) | Wenn umgesetzt: wem nutzt es / wer trägt die Nachteile? |
+|---|---|---|
+| Bürger können staatliches Handeln anhand von Informationen prüfen | Nachweispflicht eines berechtigten Interesses vorgesehen | Mehr Entscheidungsspielraum für Behörden; höhere Zugangshürde für Antragstellende |
+| Journalistische und zivilgesellschaftliche Kontrolle | Ausschluss von Presse, zivilgesellschaftlichen Organisationen und weiteren Personengruppen vorgesehen | Geringere externe Prüfmöglichkeiten; Nachteile für öffentliche Kontrolle |
+| Nachvollziehbare Zuständigkeit und Entscheidungen | Ausweitung von Ausnahmen und Schwärzung auch leitender Beschäftigter vorgesehen | Geringere Identifizierbarkeit von Entscheidungsverantwortung; Schutzinteressen und Kontrollverlust abzuwägen |
+| Möglichst niedrigschwelliger Informationszugang | Laut Brief Gefahr deutlich höherer Kosten für verbleibende Anträge | Antragstellende könnten stärker belastet werden; reale Gebührenentwicklung nicht belegt |
+
+**Relation zwischen Ziel, Entscheidung und Wirkung:** Weniger Informationszugang kann die unabhängige Prüfung staatlicher Entscheidungen erschweren. Davon wäre auch die Aufklärung von Umweltmesslücken, Genehmigungen und der Verteilung von Folgekosten betroffen. Ein beabsichtigter Schutz bestimmter Unternehmen oder eine tatsächlich schon eingetretene Rechtsänderung ist damit nicht bewiesen.
+
+Der Brief nennt **83 %** Zustimmung zu mehr behördlicher Transparenz aus einer im Auftrag des Bundes erstellten Studie. Der Originalstudien-Nenner und die Stichprobenmethode sind in diesem Auszug noch nicht unabhängig verifiziert. Die übrigen 17 % dürfen nicht pauschal als Ablehnung interpretiert werden.
+
+[Offener Brief, 7. Juli 2026 – FragDenStaat, 139 Organisationen](https://fragdenstaat.de/artikel/policy/2026/07/xy-organisationen-fordern-rettet-die-informationsfreiheit/?pk_campaign=mailing-202607071045-723). Eine PDF-Archivkopie (10 Seiten) liegt im Forschungsbestand vor. Der Brief belegt die gemeinsame Stellungnahme und ihre Beschreibung der angekündigten Maßnahmen; der aktuelle Gesetzgebungsstand, Abstimmung und Umsetzung müssen davon getrennt belegt werden.
+
+### Zeitlicher Verlauf | dokumentierte Entscheidungen, Ergebnisse und Kontrollfragen
+
+| Zeit | Verantwortliche Stelle / Akteure | Dokumentierter Vorgang | Wirkung / Vergleich |
+|---|---|---|---|
+| 1990 → 2013 | An regionalen Grauzementkartellen beteiligte Unternehmen; BGH | Gerichtsfeststellungen zu Mengenabsprachen; Beschluss 26.02.2013 | Wettbewerbsbeschränkung nachgewiesen; keine Aussage über heutige Absprachen |
+| 2017 → 2022 → 2023 → 2030 | Trinkwasserkommission, Regelsetzung und Vollzug | Kritik an unterbliebener Chrom-Grenzwertabsenkung (2017); neue AG beschlossen (2022), Arbeit laut Protokoll 2023 noch ruhend; Grenzwert 25 → 5 µg/l ab 2030 | Künftiger Grenzwert sinkt um 80 %; tatsächliche lokale Messwerte und Umsetzungswirkung offen |
+| 2019 → 2024 | NRW-Depositionsmessprogramm | 97 → 60 gelistete Messpunkte | −38,1 % gelistete Messpunkte; zugleich Nickelmittel an 43 konstanten Orten +16,37 %. Ursachen der Veränderungen getrennt prüfen. |
+| 2025 → 07.07.2026 | Union/SPD; Koalitionsausschuss; 139 unterzeichnende Organisationen | Reformziel 2025 versus Einschränkungspläne laut offenem Brief 2026 | Dokumentierter Konflikt über den Zugang zu Informationen und die Kontrollmöglichkeiten; Beschluss-/Gesetzesstand separat prüfen. |
+
+Die zentrale Frage ist nicht nur, **ob** ein Messwert, eine Zahlung oder eine Regel existiert, sondern **wer entscheidet, wer davon profitiert, wer die Kosten trägt und welche unabhängige Kontrolle tatsächlich möglich ist**. Quantifizierte Befunde, institutionelle Zuständigkeiten und noch nicht belegte Absichten bleiben getrennt.
+
 ### Luft | Nordrhein-Westfalen: weniger Messpunkte, erhöhte Nickelwerte
 
 | Vergleich | 2019 / Bezugswert | 2024 / Ist | Verhältnis und Änderung |
