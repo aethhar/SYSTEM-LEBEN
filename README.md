@@ -1,138 +1,106 @@
 # SYSTEM LEBEN — ACT IN THE BEST INTEREST OF LIFE
 
-**SEIN statt HABEN — Wissen in wirksamen Schutz des Lebens übersetzen.**
+**SEIN statt HABEN**
 
-Forschungsarchiv von Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-552X) · Stand 18.12.2026
+Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-552X) · Stand 18.12.2026
 
-## Worum geht es?
+## 1. Luft: Messabdeckung und Schadstoffdeposition in NRW
 
-Luft, Wasser, Boden, Nahrung, Gesundheit, Biodiversität, wirtschaftliche Anreize, Forschung und öffentliche Verantwortung werden oft getrennt betrachtet. SYSTEM LEBEN untersucht diese Schnittstellen gemeinsam: Werden Belastungen vollständig und vergleichbar erfasst, werden Schutzaufträge umgesetzt, und verbessern die Maßnahmen tatsächlich die Lebensgrundlagen?
+[29 amtliche Jahresdateien 1996–2024](data/original/nrw-deposition/) · [Auswertung 2019–2024](data/derived/nrw-deposition/) · [Berechnung und Beurteilungsgrundlagen](analysis/SOLL_IST_WIRKUNG.md)
 
-Die Untersuchung folgt einer überprüfbaren Kette:
-
-**Wissen → Entscheidung → Finanzierung → Umsetzung → Messung → Wirkung → Korrektur**
-
-Die vorliegenden Auswertungen beruhen auf den jeweils verlinkten Originalquellen, Messwerten, Bezugsgrößen und Zeiträumen. Für jede konkrete Aussage ist erkennbar, welche Quelle sie belegt und welche Angaben fehlen. Wo ein Nachweis fehlt, ist die Frage offen. Dimension, Relation und Proportion werden durch Substanz, Menge, Einheit, Medium, Ort, Zeitraum und nachgewiesene Wirkung beschrieben.
-
-## Drei konkrete Einstiege
-
-### 1. Messabdeckung und tatsächliche Umweltbelastung
-
-| Kennzahl | 2019 | 2024 | Veränderung |
+| Messjahr | Gelistete Staubdepositionsmesspunkte | Messpunkte mit numerischem Ni-Wert | Ni über amtlichem Immissionswert |
 |---|---:|---:|---:|
-| Aufgeführte NRW-Staubdepositionsmesspunkte | 97 | 60 | −38,1 % |
-| Nickelmittel an 43 konstanten Messpunkten (µg/m²/Tag) | 43,11 | 50,16 | +16,4 % |
-| Punkte über dem Nickel-Vergleichswert im konstanten Panel | 32/43 | 31/43 | −1 Punkt |
+| 2019 | 97 | 96 | 62 (64,6 %) |
+| 2020 | 86 | 82 | 54 |
+| 2021 | 88 | 84 | 54 |
+| 2022 | 88 | 83 | 55 |
+| 2023 | 80 | 76 | 49 |
+| 2024 | 60 | 56 | 43 (76,8 %) |
 
-**Beobachtung:** Die Zahl der gelisteten Messpunkte sank; zugleich änderten sich die Belastungsindikatoren unterschiedlich. Daraus ergibt sich die konkrete Frage, wie Messnetzentscheidungen begründet und Lücken ausgeglichen werden. Das Panel ist nicht repräsentativ für ganz NRW, und diese Daten sind nicht mit der Gesamtzahl aller Luftmessstationen gleichzusetzen.
+**2019–2024: 37 weniger gelistete Messpunkte (−38,1 %), 40 weniger numerische Nickelwerte (−41,7 %).**
 
-[Auswertung mit Soll-Ist-Vergleich und Methodik](analysis/SOLL_IST_WIRKUNG.md) · [Jahresdaten 1996–2024](data/original/nrw-deposition/) · [Standortdaten](data/derived/nrw-deposition/)
+### Veränderung an konstanten Messorten (2019–2024)
 
-### 2. Industrie, Umweltüberwachung und Informationszugang
+| Substanz | Messorte | Einheit | 2019 | 2024 | Änderung |
+|---|---:|---|---:|---:|---:|
+| Staub | 45 | g/m²/Tag | 0,1506 | 0,1575 | +4,54 % |
+| Blei | 43 | µg/m²/Tag | 41,03 | 40,96 | −0,19 % |
+| Cadmium | 43 | µg/m²/Tag | 0,7442 | 0,6140 | −17,50 % |
+| Arsen | 43 | µg/m²/Tag | 2,088 | 2,126 | +1,78 % |
+| Nickel | 43 | µg/m²/Tag | 43,11 | 50,16 | +16,37 % |
 
-Die Arbeiten zu Geseke/Erwitte, Schelklingen, Burglengenfeld und weiteren Anlagen prüfen Messumfang, Stoffströme, Berichtsformate, Überwachungsmaßnahmen und tatsächliche Wirkung. Für Burglengenfeld liegt ein Originalquellenpaket mit 93 Dateien vor; für eine vollständige fachliche Prüfung sind insbesondere Rohdaten, Messstatus, Kanaldefinitionen und die Zuordnung zu Genehmigungsauflagen erforderlich.
+Nickel-Vergleichswert: **15 µg/m²/Tag**. Im konstanten Panel überschritten 2019 32 von 43 und 2024 31 von 43 Messorten den Vergleichswert.
 
-[Quellenstatus Schwandorf/Burglengenfeld](analysis/schwandorf-quellenstatus.md) · [Forschungsregister für industrielle Emissionen und Kontrolle](analysis/STATE_OF_KNOWING.md)
+**Ursache → Wirkung:** Die geringere Anzahl numerischer Messwerte reduziert die beobachtete Abdeckung. Der Vergleich identischer Messorte zeigt Veränderungen der Deposition unabhängig vom Wechsel der im Panel enthaltenen Orte. Er belegt nicht, welche Emissionsquellen diese Veränderungen verursacht haben. Dafür fehlen standortbezogene Emissionsfrachten, Ausbreitungsdaten und dokumentierte Stationsentscheidungen. Die Zahlen beziehen sich ausschließlich auf das ausgewertete Depositionsprogramm, nicht auf alle NRW-Luftmessstationen.
 
-### 3. Vom Einzelfall zur systemübergreifenden Untersuchung
+## 2. Industrie: Emissionen, Messereignisse und Überwachung
 
-Die Frage ist nicht nur, ob eine einzelne Messung formal den Vorgaben entspricht, sondern wie industrielle Stoffströme, Umweltmedien, Exposition, wissenschaftliche Evidenz, Diagnostik, Finanzierung und Kontrollpraxis zusammenwirken. Historische Verantwortung und die Überlieferung wissenschaftlichen Wissens gehören zu dieser Untersuchung, ebenso wie die Überprüfung heutiger Schutzmaßnahmen.
-
-## Themen und direkt zugängliche Arbeiten
-
-| Themenfeld | Was untersucht wird | Bereits zugänglicher Einstieg |
+| Anlage / Datengrundlage | Dokumentierter Ist-Zustand | Fehlende Nachweise |
 |---|---|---|
-| Luft, Staub, Metalle | Messnetze, Datenabdeckung, Vergleichbarkeit, Trends | [SOLL–IST–WIRKUNG](analysis/SOLL_IST_WIRKUNG.md) |
-| Industrie, Emissionen und Abfälle | Messkanäle, Massenbilanz, Überwachung und Korrektur | [Schwandorf](analysis/schwandorf-quellenstatus.md), [Forschungsfelder SL-01–04](analysis/STATE_OF_KNOWING.md) |
-| Wasser, Abwasser, Boden und Nahrungsnetz | Getrennte Stoffbilanzen und analytische Nachweise | [Forschungsregister SL-06](analysis/STATE_OF_KNOWING.md) |
-| Gesundheit und Entwicklung | Exposition, Dosis, Diagnostik, Leitlinien und Forschungslücken | [Wissenschaftliche Arbeitsfassung V03 (PDF)](SYSTEM_LEBEN_Wissenschaftliche_Arbeitsfassung_V03.pdf), [Literatur- und Leitlinienaudit](analysis/HISTORISCHES_WISSEN_LEITLINIEN_EVIDENZAUDIT.md) |
-| Biodiversität | Messungen zu Insekten, Wirkung von Schutzprogrammen | [Hallmann 2017](data/original/hallmann-2017/), [Schwebfliegen](data/original/hallmann-hoverflies-2020/) |
-| Historische Verantwortung | Archivquellen, Zwangsarbeit, Menschenrechtsverletzungen, dokumentierte institutionelle Geschichte | [Historische Verantwortung](analysis/HISTORISCHE_VERANTWORTUNG.md), [NS-Forschungsbestandsregister](analysis/NS_FORSCHUNG_BESTANDSREGISTER.md), [Quellenmatrix](analysis/NS_FORSCHUNG_LEITLINIEN_QUELLENMATRIX.md), [Arolsen/Geseke](analysis/AROLSEN_GESEKE_QUELLENPFAD.md) |
-| Finanzierung, Transparenz und Verantwortung | Wer erhält welche Mittel für welche Leistungen? Welche Wirkung ist nachgewiesen? | [Forschungsethik und Transparenz](analysis/FORSCHUNGSETHIK_RECHTE_TRANSPARENZ.md), [Prüfraster](analysis/SOLL_IST_WIRKUNG.md) |
-| Dialog mit den zuständigen Institutionen | Konkrete Anfragen, Antworten, Zuständigkeiten und ausstehende Informationen | [Korrespondenz und Adressaten](correspondence/README.md) |
+| Burglengenfeld (LRA Schwandorf) | 93 Dateien; Jahresklassierungen 2022–2025 und Einzelmessberichte | Zeitlich aufgelöste Rohdaten, Statuscodes, Messkanaldefinition und vollständige Genehmigungsbescheide |
+| Schelklingen, Geseke/Erwitte, Rüdersdorf und weitere Anlagen | Standortbezogene Anfragen und Messunterlagen; [Forschungsregister SL-01–04](analysis/STATE_OF_KNOWING.md) | Vergleichbare Stofffrachten, Betriebszustände und Prüfakten |
 
-## An wen richtet sich die Untersuchung – und was wird erbeten?
+[Schwandorf-Quellenstatus](analysis/schwandorf-quellenstatus.md) · [Anfragen an acht Anlagenadressen am 11.12.2026](correspondence/README.md)
 
-| Adressaten | Konkretes Anliegen |
+**Ursache → Wirkung:** Einsatzstoff und Metallgehalt → Prozess- und Abscheidebedingungen → Emissionsfracht und Rückstände → Ausbreitung/Deposition → Exposition. Zur Quantifizierung gehören Massen, Konzentrationen, Volumenstrom, Betriebsdauer, Messorte und chemische Spezies. Ohne diese Größen lässt sich die Belastung durch eine bestimmte Quelle nicht vollständig quantifizieren. Eine Emissionsmessung allein belegt keine individuelle Exposition.
+
+## 3. Wasser, Nahrung und Ökosysteme
+
+| Gebiet / Zeitraum | Kennzahl | Beobachteter bzw. berichteter Ist-Wert | Quelle |
+|---|---|---:|---|
+| Europa, Berichtszeitraum 2015–2021 | Oberflächenwasserkörper in gutem/sehr gutem ökologischem Zustand | 37 % | [EEA, Europe's state of water 2024](https://www.eea.europa.eu/en/analysis/publications/europes-state-of-water-2024/) |
+| Europa, 2015–2021 | Oberflächenwasserkörper in gutem chemischem Zustand | 29 % | [EEA Wasserbericht 2024](https://www.eea.europa.eu/en/analysis/publications/europes-state-of-water-2024/) |
+| OSPAR, Bewertung 2023 | Teilregionen mit schlechtem Zustand bezüglich Gefahrstoffen in Indikatororganismen | 10 von 12 | [OSPAR Originalbewertung](https://oap.ospar.org/en/ospar-assessments/quality-status-reports/qsr-2023/thematic-assessments/hazardous-substances/) |
+
+Diese Befunde betreffen Oberflächengewässer und marine Indikatororganismen; sie sind keine Messwerte am Trinkwasseranschluss.
+
+**Ursache → Wirkung:** Eintrag → Transport und Umwandlung → Konzentration in Wasser, Sediment und Organismen → biologische Wirkung. Für lokale Quellenzuordnungen fehlen zusammengeführte Einleitmengen, Probenahmeorte, Analytik und zeitlich passende Expositionsdaten.
+
+Biodiversität: [Hallmann et al. 2017, Original-Supplemente](data/original/hallmann-2017/) · [Schwebfliegen Wahnbachtal, 1989 und 2014](data/original/hallmann-hoverflies-2020/)
+
+## 4. Gesundheit, Entwicklung, historische Forschung und Finanzierung
+
+| Gegenstand | Dokumentierte Grundlage | Ausstehender Nachweis |
+|---|---|---|
+| Umwelttoxikologie und Diagnostik | [Wissenschaftliche Arbeitsfassung V03 (PDF)](SYSTEM_LEBEN_Wissenschaftliche_Arbeitsfassung_V03.pdf), [Leitlinien- und Evidenzaudit](analysis/HISTORISCHES_WISSEN_LEITLINIEN_EVIDENZAUDIT.md) | Stoff-, dosis-, zeit- und populationsbezogene Zuordnung konkreter Gesundheitswirkungen |
+| Zwangsarbeit, Menschenrechtsverletzungen, historische Wissensüberlieferung | [Historische Originalquellen und Archivsignaturen](analysis/HISTORISCHE_VERANTWORTUNG.md), [NS-Forschungsbestandsregister](analysis/NS_FORSCHUNG_BESTANDSREGISTER.md), [Quellenmatrix](analysis/NS_FORSCHUNG_LEITLINIEN_QUELLENMATRIX.md), [Arolsen/Geseke](analysis/AROLSEN_GESEKE_QUELLENPFAD.md) | Quellenkritisch belegte konkrete institutionelle und methodische Kontinuitäten |
+| Forschung und industrielle Finanzierung | [Originalstudien und Dokumentenanalysen](data/original/industry/), [Forschungsethik und Transparenz](analysis/FORSCHUNGSETHIK_RECHTE_TRANSPARENZ.md) | Vollständige Zuordnung von Zahlungen, Empfängern, Leistungen, Entscheidungen und messbaren Wirkungen |
+
+**Ursache → Wirkung:** Belastung, Dosis und Expositionsdauer → biologische Mechanismen → messbarer Endpunkt. Forschungsfinanzierung → konkrete Entscheidung oder Leistung → messbarer Ausgang. Zeitliche Gleichzeitigkeit und Zahlungen allein sind kein Beleg für einen ursächlichen Zusammenhang.
+
+[Vollständiges Forschungsregister mit zwölf Untersuchungsfeldern](analysis/STATE_OF_KNOWING.md) · [SOLL–IST–WIRKUNG: Messwerte und Originalquellen](analysis/SOLL_IST_WIRKUNG.md)
+
+## 5. Institutionelle Adressaten und tatsächliche Reaktionen
+
+Neun E-Mails an Organisationen am 13.12.2026, je vier PDF-Anhänge. Stand 18.12.2026:
+
+| Empfänger | Antwort / Ist-Stand |
 |---|---|
-| Umwelt- und Genehmigungsbehörden, Messnetzbetreiber | Originaldaten, Messmethoden, nachvollziehbare Begründungen für Messnetzentscheidungen, dokumentierte Maßnahmen und Nachkontrollen. |
-| Anlagenbetreiber und Messinstitute | Vergleichbare Emissionsdaten, Messstatus, Bezugsgrößen und Stoffstrombilanzen; sachliche Klärung widersprüchlicher Berichtsangaben. |
-| Forschungseinrichtungen, medizinische Fachgesellschaften und Labore | Unabhängige Prüfung der Evidenz, Methoden, Expositionspfade, diagnostischen Lücken und klinischen Relevanz. |
-| Archive und historische Forschung | Erschließung von Originalakten, Archivsignaturen, Provenienz und nachweisbaren institutionellen Zusammenhängen. |
-| Parlamente, Informationsfreiheitsstellen, Zivilgesellschaft und Journalismus | Überprüfbarer Informationszugang, Prüfung institutioneller Anreize und Verantwortlichkeiten sowie nachvollziehbare politische und administrative Korrektur. |
+| Amnesty International | 13.12.: automatischer Eingang |
+| LobbyControl | 14.12.: keine vertiefte Bearbeitung; Verweis an andere Stellen |
+| Transparency International | 14.12.: Verweis an Informationsfreiheitsstelle NRW |
+| ClientEarth | 15.12.: keine individuelle Rechtsberatung |
+| BUND, Netzwerk Recherche, FragDenStaat/OKFN, Mehr Demokratie, DGIF | Keine Antwort im geprüften Postfach gefunden |
 
-Das sind Forschungs- und Kooperationsanliegen, keine behaupteten Feststellungen über die Schuld einzelner Personen oder Einrichtungen. Der nachweisbare Stand bereits erfolgter Kontaktaufnahmen ist im [Adressaten- und Korrespondenzregister](correspondence/README.md) dokumentiert.
+[Korrespondenzregister: Behörden, UN, Journalismus und Anlagenbetreiber](correspondence/README.md)
 
-## Konkrete Verbesserungen
+| Zuständigkeit | Konkreter Gegenstand |
+|---|---|
+| Messnetzbetreiber / Umweltbehörde | Begründung der 2019–2024 veränderten Messabdeckung; Stationshistorie und Ersatzmessungen |
+| Genehmigungsbehörden / Anlagenbetreiber | Vollständige Rohdaten, Bezugsgrößen und Prüfberichte; Stoffbilanzen und Nachkontrollen |
+| Fachgesellschaften / Forschung / Labore | Prüfbarkeit von Expositions- und Wirkungsnachweisen, Messmethoden und diagnostischen Endpunkten |
+| Informationsfreiheit / Parlamente / Öffentlichkeit | Eingangs-, Bearbeitungs- und Entscheidungsnachweise zu Informationsanträgen; Zuordnung von Finanzierung zu Leistungen und Ergebnissen |
 
-1. Originalmesswerte mit Metadaten, Ausfallkennzeichnung und nachvollziehbaren Versionen zugänglich machen.
-2. Veränderungen von Messnetzen und Auswahlkriterien dokumentieren und ihre Auswirkung auf die Aussagekraft prüfen.
-3. Umweltmedien und Stoffströme gemeinsam untersuchen, ohne Emission, Immission, individuelle Exposition und Gesundheitsfolgen gleichzusetzen.
-4. Finanzmittel, tatsächliche Leistungen und messbare Ergebnisse aufeinander beziehen.
-5. Zuständigkeiten, offene Fragen, Maßnahmen und unabhängige Nachkontrollen in einem fortlaufenden Register dokumentieren.
+## Dateien, Quellen, Reproduktion
 
-## Vollständigkeit des Archivs
+- [Wissenschaftliche Arbeitsfassung V03 (PDF)](SYSTEM_LEBEN_Wissenschaftliche_Arbeitsfassung_V03.pdf) · [frühere Textfassung V02](analysis/SYSTEM_LEBEN_Wissenschaftliche_Schrift_V02.md)
+- [Quellenregister, Nutzungsrechte, Prüfsummen](DATA_SOURCES.csv) · [SHA-256-Dateiliste](SHA256SUMS.txt) · [Zitation](CITATION.cff)
+- [Originaldaten](data/original/) · [Auswertungsdateien](data/derived/) · [Rechenmethoden](methods/)
+- [Gesamten öffentlichen Dateibestand als ZIP herunterladen](https://github.com/aethhar/SYSTEM-LEBEN/archive/refs/heads/main.zip)
 
-Der öffentliche Bestand ist ein zusammenhängender, aber noch nicht vollständiger Arbeitsstand. Die wissenschaftliche Arbeitsfassung, veröffentlichte Analysen, Originaldaten und Rechenwege sind unten miteinander verknüpft. Weitere lokal gesicherte Originale und vertrauliche Korrespondenz werden erst nach fachlicher, Datenschutz- und Rechteprüfung in veröffentlichungsfähiger Form ergänzt. Eine fehlende Veröffentlichung ist kein Nachweis fehlender Daten.
+```sh
+python3 methods/nrw_standortpanel.py > panel_recomputed.csv
+shasum -a 256 -c SHA256SUMS.txt
+```
 
----
-
-## Wissenschaftlicher Hintergrund, Daten und Reproduktion
-
-Offenes Forschungsarchiv zu Umwelt, Gesundheit, Biodiversität und überprüfbarer Wirksamkeit von Schutzmaßnahmen. Eigeninitiierte Untersuchung; keine behördliche, medizinische oder rechtliche Begutachtung.
-
-## Forschungsziel: Warum SYSTEM LEBEN?
-
-SYSTEM LEBEN untersucht nicht nur einzelne Umweltmesswerte, sondern die gesamte Wirkungskette zwischen vorhandenem Wissen, industriellen Stoffströmen, Umweltbelastung, Gesundheit und Entwicklung, wirtschaftlichen Interessen, institutioneller Verantwortung und tatsächlicher Schutzwirkung.
-
-Die zentrale Frage lautet: **Wo und warum gehen auf dem Weg vom wissenschaftlichen Wissen über gesetzliche Vorgaben, Finanzierung und Umsetzung bis zur messbaren Wirkung notwendige Informationen oder Schutzmaßnahmen verloren?** Historische Verantwortung, mögliche Interessenkonflikte und diagnostische Lücken werden als konkrete, überprüfbare Forschungsfragen bearbeitet. Die Untersuchung trennt nachgewiesene Zusammenhänge von Hypothesen und berücksichtigt Gegenbelege.
-
-**[STATE OF KNOWING — Forschungsprogramm, Systemkarte und 12 miteinander verbundene Untersuchungsfelder](analysis/STATE_OF_KNOWING.md)**
-
-Das gemeinsame Prinzip ist SOLL – IST – WIRKUNG – KONTROLLE – KORREKTUR, über den gesamten Lebenszyklus einer Maßnahme. Die nachfolgenden Datensätze bilden erste Belegbausteine, nicht den gesamten Forschungsstand.
-
-
-**[Historische Verantwortung — Menschenversuche, Reichsbahn, Zementindustrie und Nummernregister](analysis/HISTORISCHE_VERANTWORTUNG.md)**: Quellenregister mit Originaldigitalisaten, Archivsignaturen, belegten Verflechtungen und offenen Einzelfallnachweisen.
-
-**[Korrespondenzregister – Anfragen, Antworten und offene Nachweise](correspondence/README.md)**
-
-**[Forschungsethik, Eigentum, institutionelle Verantwortung und Transparenz](analysis/FORSCHUNGSETHIK_RECHTE_TRANSPARENZ.md)** – ergänzende Forschungsfragen zu I.G. Farben, medizinischer Dokumentation, Rotem und Grünem Kreuz, Vermögensentzug und Kontrollmechanismen.
-
-## Urheberschaft und Zitierweise
-
-Initiatorin und Herausgeberin des Forschungsarchivs: Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-552X). Zusammenstellung und technische Auswertung mit KI-Unterstützung. Die Urheberschaft der Originaldaten verbleibt bei den jeweiligen Quellenautoren (siehe DATA_SOURCES.csv). Zitierinformationen: [CITATION.cff](CITATION.cff).
-
-## Daten herunterladen
-
-- [NRW Staubdeposition 1996–2024: 29 unveränderte Excel-Originale](data/original/nrw-deposition/)
-- [Hallmann et al. 2017: drei unveränderte Supplement-Dateien](data/original/hallmann-2017/)
-- [Schwebfliegen im Wahnbachtal: sechs Originaldateien zu 1989 und 2014](data/original/hallmann-hoverflies-2020/) (Zenodo, 2020)
-- [NRW: vorhandene Auswertungen 2019–2024](data/derived/nrw-deposition/)
-- [Quellen, Nutzungsrechte, Prüfsummen](DATA_SOURCES.csv)
-- [SHA-256](SHA256SUMS.txt)
-- [Methoden und Rechenweg](methods/)
-
-Alle Dateien sind auch über Code → Download ZIP gemeinsam abrufbar. Die Originaldaten wurden nicht umgeschrieben. Die Auswertungsdateien sind davon getrennt.
-
-## Vergleich: SOLL – IST – WIRKUNG
-
-[Erster systemübergreifender Vergleich und Prüfraster](analysis/SOLL_IST_WIRKUNG.md): historische Ausgangslage, Schutzauftrag, Finanzierung, Umsetzung und messbare Wirkung.
-
-## Quellen und Beleggrenzen
-
-Hallmann et al. (2017), PLOS ONE, DOI [10.1371/journal.pone.0185809](https://doi.org/10.1371/journal.pone.0185809), Creative Commons Attribution License. Die Dateien S003–S005 sind Supplemente der Originalstudie. NRW: LANUK NRW, OpenGeodata NRW, Datenlizenz Deutschland Zero 2.0. Quellen und individuelle Hashes stehen im Datenregister.
-
-Die Messreihen erlauben keine unmittelbare Ableitung individueller Krankheitsursachen oder die Feststellung von Rechtsverstößen. Fehlende Werte sind nicht gleich Null. Stationswechsel, Messverfahren, Grenzwertbezug und Exposition müssen gesondert geprüft werden.
-
-## Reproduktion
-
-Python 3, Standardbibliothek: im Repository-Wurzelverzeichnis:
-
-    python3 methods/nrw_standortpanel.py > panel_recomputed.csv
-    shasum -a 256 -c SHA256SUMS.txt
-
-Das Standortpanel verwendet nur ortsstabile Stationen und vollständige Reihen je Stoff 2019–2024. Die Parser- und Panel-Dateien wurden für portable Pfade angepasst. Nicht alle archivierten Auswertungen werden durch dieses eine Skript erzeugt.
-
-## Umfang und Rechte
-
-Öffentlicher Teilbestand, Stand 18.12.2026. Weitere Themen: industrielle Emissionen, Wasser, Gesundheit und Entwicklung, historische Verantwortung, Finanzströme und Kontrollmechanismen. Weitere Daten werden nach Herkunfts-, Rechte- und Datenschutzprüfung ergänzt. Private Unterlagen, nicht freigegebene Korrespondenz und Dokumente mit ungeklärter Weitergabeberechtigung bleiben außerhalb dieses Archivs. Die Lizenzen der Drittquellen bleiben unverändert. Für eigene Auswertungen ist eine allgemeine Nachnutzungslizenz noch nicht festgelegt. Bitte Quelle und Version nennen.
+Der öffentliche Bestand ist ein Teilbestand. Vertrauliche Korrespondenz, persönliche Gesundheitsdaten und Originale mit ungeklärten Weitergaberechten sind nicht öffentlich. Originaldaten und eigene Auswertungen bleiben getrennt. Urheberschaft und Drittquellenlizenzen stehen im Quellenregister; eine allgemeine Nachnutzungslizenz für eigene Auswertungen ist noch offen. Strukturierung und technische Auswertung mit KI-Unterstützung.
