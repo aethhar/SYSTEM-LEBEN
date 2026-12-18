@@ -4,6 +4,20 @@
 
 Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-552X) · Stand 18.12.2026
 
+## Blinde Flecken — auf einen Blick
+
+| Dokumentierter Befund | Konkrete Informationslücke | Konsequenz für die Ursachenanalyse |
+|---|---|---|
+| 97 → 60 gelistete Depositionsmesspunkte (2019–2024) | −37 Messpunkte; Stationsentscheidungen und Ersatzmessungen nicht vollständig belegt | Veränderungen der räumlichen Beobachtungsabdeckung nicht vollständig erklärbar |
+| 0 gelistete Messorte innerhalb von 20 km um den Ortsbezug Geseke (2019–2024); nächster ca. 68 km | Keine Werte dieses Depositionsprogramms im angegebenen Nahbereich | Lokale Deposition durch dieses Programm allein nicht quantifizierbar |
+| Nickel an 43 festen Messorten: 43,11 → 50,16 µg/m²/Tag | Verknüpfte Emissions-, Ausbreitungs- und Standortdaten fehlen | Anstieg nachgewiesen; Verursacher nicht bestimmt |
+| Stoffstrom → Umweltmedium → Exposition → Wirkung | Keine vollständig gekoppelte lokale Stoffbilanz und Expositionsreihe | Konkrete Gesundheits- oder Ökosystemwirkung einer Anlage nicht quantifiziert |
+| 9 institutionelle Anfragen, 4 Eingangsreaktionen | Keine dokumentierte vollständige fachliche Prüfung der vier Anlagen | Einzelfragen bislang ohne nachgewiesenen vollständigen Sachentscheid |
+
+[Datengrundlage und Rechenweg](analysis/SOLL_IST_WIRKUNG.md) · [Kausalitätsregister SL-01–07](analysis/STATE_OF_KNOWING.md) · [Korrespondenz](correspondence/README.md)
+
+![Ursache-Wirkung-Kette mit markierten Nachweislücken und dem Nahbereich Geseke](figures/03_ursache_wirkung_luecken.png)
+
 ## 1. Luft: Messabdeckung und Schadstoffdeposition in NRW
 
 [29 amtliche Jahresdateien 1996–2024](data/original/nrw-deposition/) · [Auswertung 2019–2024](data/derived/nrw-deposition/) · [Berechnung und Beurteilungsgrundlagen](analysis/SOLL_IST_WIRKUNG.md)
@@ -19,6 +33,10 @@ Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-5
 
 **2019–2024: 37 weniger gelistete Messpunkte (−38,1 %), 40 weniger numerische Nickelwerte (−41,7 %).**
 
+![Zeitreihe: Rückgang der gelisteten Messpunkte und numerischen Nickelwerte 2019–2024](figures/01_messabdeckung.png)
+
+**Abgleich der Schwellenzählung:** Die obige Tabelle verwendet die nach amtlicher Rundungsregel im [SOLL–IST–WIRKUNG-Audit](analysis/SOLL_IST_WIRKUNG.md) ausgewiesenen Zählungen (62, 54, 54, 55, 49, 43). Die ältere [Auswertungs-CSV](data/derived/nrw-deposition/Auswertung_2019_2024.csv) enthält abweichend 63, 55, 55, 56, 49, 43. Beide Bestände bleiben erhalten; die Zählungen werden nicht vermischt. Die Anzahlen der gelisteten Messpunkte und numerischen Nickelwerte stimmen überein.
+
 ### Veränderung an konstanten Messorten (2019–2024)
 
 | Substanz | Messorte | Einheit | 2019 | 2024 | Änderung |
@@ -30,6 +48,8 @@ Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-5
 | Nickel | 43 | µg/m²/Tag | 43,11 | 50,16 | +16,37 % |
 
 Nickel-Vergleichswert: **15 µg/m²/Tag**. Im konstanten Panel überschritten 2019 32 von 43 und 2024 31 von 43 Messorten den Vergleichswert.
+
+![Nickelmittel 2019 und 2024 mit Vergleichswert und Veränderung der fünf Stoffe](figures/02_festes_panel.png)
 
 **Ursache → Wirkung:** Die geringere Anzahl numerischer Messwerte reduziert die beobachtete Abdeckung. Der Vergleich identischer Messorte zeigt Veränderungen der Deposition unabhängig vom Wechsel der im Panel enthaltenen Orte. Er belegt nicht, welche Emissionsquellen diese Veränderungen verursacht haben. Dafür fehlen standortbezogene Emissionsfrachten, Ausbreitungsdaten und dokumentierte Stationsentscheidungen. Die Zahlen beziehen sich ausschließlich auf das ausgewertete Depositionsprogramm, nicht auf alle NRW-Luftmessstationen.
 
@@ -74,6 +94,8 @@ Biodiversität: [Hallmann et al. 2017, Original-Supplemente](data/original/hallm
 
 Neun E-Mails an Organisationen am 13.12.2026, je vier PDF-Anhänge. Stand 18.12.2026:
 
+![Drei persönliche Antworten, eine automatische Bestätigung, fünf ohne gefundene Antwort](figures/04_korrespondenz.png)
+
 | Empfänger | Antwort / Ist-Stand |
 |---|---|
 | Amnesty International | 13.12.: automatischer Eingang |
@@ -101,6 +123,8 @@ Neun E-Mails an Organisationen am 13.12.2026, je vier PDF-Anhänge. Stand 18.12.
 ```sh
 python3 methods/nrw_standortpanel.py > panel_recomputed.csv
 shasum -a 256 -c SHA256SUMS.txt
+# Diagramme erzeugen (Python mit matplotlib)
+python3 methods/visual_summary.py
 ```
 
 Der öffentliche Bestand ist ein Teilbestand. Vertrauliche Korrespondenz, persönliche Gesundheitsdaten und Originale mit ungeklärten Weitergaberechten sind nicht öffentlich. Originaldaten und eigene Auswertungen bleiben getrennt. Urheberschaft und Drittquellenlizenzen stehen im Quellenregister; eine allgemeine Nachnutzungslizenz für eigene Auswertungen ist noch offen. Strukturierung und technische Auswertung mit KI-Unterstützung.
