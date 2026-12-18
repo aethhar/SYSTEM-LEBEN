@@ -4,19 +4,67 @@
 
 Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-552X) · Stand 18.12.2026
 
-## Blinde Flecken — auf einen Blick
+## Was wird beobachtet – und was bleibt unbeobachtet?
 
-| Dokumentierter Befund | Konkrete Informationslücke | Konsequenz für die Ursachenanalyse |
+SYSTEM LEBEN untersucht, wie industrielle Produktion, staatliche Kontrolle, Umweltbelastung und die Verteilung von Folgekosten zusammenhängen. Die folgenden Vergleiche zeigen überprüfbare Größenordnungen; sie sind keine Behauptung, dass alle Befunde dieselbe Ursache haben.
+
+### Luft | Nordrhein-Westfalen: weniger Messpunkte, erhöhte Nickelwerte
+
+| Vergleich | 2019 / Bezugswert | 2024 / Ist | Verhältnis und Änderung |
+|---|---:|---:|---:|
+| Gelistete Staubdepositionsmesspunkte | 97 | 60 | 62 % des Ausgangsbestands; −38,1 % |
+| Messpunkte mit numerischem Nickelwert | 96 | 56 | −41,7 % |
+| Nickelmittel an denselben 43 Messorten | 43,11 µg/m²/Tag | 50,16 µg/m²/Tag | +16,37 % |
+| Nickelmittel 2024 gegenüber Immissionswert | 15 µg/m²/Tag | 50,16 µg/m²/Tag | **3,34-fach** |
+| Messorte über dem Immissionswert (alle numerisch erfassten Orte des jeweiligen Jahres) | 62 / 96 = 64,6 % | 43 / 56 = 76,8 % | +12,2 Prozentpunkte; Zusammensetzung wechselte |
+| Messorte über dem Immissionswert (dieselben 43 Orte) | 32 / 43 = 74,4 % | 31 / 43 = 72,1 % | −2,3 Prozentpunkte |
+
+![Vergleich der Messpunktzahlen 2019–2024](figures/01_messabdeckung.png)
+
+**Bedeutung:** Das ausgewertete Messprogramm umfasst 2024 deutlich weniger gelistete Messpunkte als 2019. Zugleich liegt das Nickelmittel an denselben 43 Orten 2024 bei mehr als dem Dreifachen des Immissionswerts. Im konstanten Panel stieg der Mittelwert, während die Zahl der Orte über dem Immissionswert leicht sank. Die Messstellenreduktion ist nicht als Ursache des Anstiegs nachgewiesen.
+
+**Lokaler blinder Fleck:** Im Umkreis von 20 km um den untersuchten Ortsbezug Geseke ist in diesem Depositionsprogramm 2019–2024 kein Messort gelistet; der nächstgelegene liegt etwa 68 km entfernt. Das erlaubt keine lokale Stofffracht- oder Expositionsaussage. Andere Messprogramme sind getrennt zu prüfen.
+
+[Originaldaten, Rechenweg und räumliche Abdeckung](analysis/SOLL_IST_WIRKUNG.md)
+
+### Trinkwasser | Deutschland: Regeln sind nicht dasselbe wie Messwerte
+
+| Größe | Ausgangswert | Vergleichswert | Verhältnis |
+|---|---:|---:|---:|
+| Gesamtchrom nach TrinkwV Anlage 2 Teil I | 25 µg/l bis 11.01.2030 | 5 µg/l ab 12.01.2030 | −80 %; künftiger Grenzwert = 1/5 des bisherigen |
+| Geseker Trinkwasserprobe: Gesamtchrom / Cr(VI) | — | — | Ohne konkret zugeordnete Laborwerte nicht berechenbar |
+
+Die Chronologie der Trinkwasserkommission dokumentiert eine ausdrückliche Kritik an der unterbliebenen Absenkung des Chrom-Grenzwerts am 12.12.2017; eine neue AG Chrom wurde am 13.12.2022 beschlossen. Die AG-Arbeit ruhte laut Protokoll vom 27.06.2023 noch. Das zeigt den zeitlichen Abstand zwischen fachlicher Empfehlung, Umsetzung und Kontrolle. Es belegt keine lokale Belastung.
+
+[TrinkwV Anlage 2](https://www.gesetze-im-internet.de/trinkwv_2023/anlage_2.html) · [Originalprotokolle der Trinkwasserkommission](https://www.umweltbundesamt.de/themen/wasser/trinkwasser/trinkwasserkommission) · Nachweis im internen Erkenntnisregister TWK-CR-01 (Stand V37).
+
+### Geld | Bundeshaushalt 2027: Größenordnungen und tatsächliche Kostenträger
+
+| Geplante Einzelpläne laut Haushaltsausschuss 2027 | Mrd. EUR | Verhältnis zum Einzelplan BMUKN |
+|---|---:|---:|
+| Arbeit und Soziales | 203,29 | 74,5-fach |
+| Verteidigung | 109,75 | 40,2-fach |
+| Gesundheit | 15,12 | 5,5-fach |
+| Umwelt (BMUKN) | 2,73 | 1 |
+
+Das sind geplante Bundes-Einzelpläne für dasselbe Haushaltsjahr. Sie umfassen nicht sämtliche Ausgaben des jeweiligen Bereichs, insbesondere keine Gesamtgesundheitsausgaben oder die gesamten Umwelt- und Klimaausgaben. Die Relationen zeigen Haushaltsgrößenordnungen, nicht, welcher Anteil von Umweltschäden bezahlt wird.
+
+[Arbeit und Soziales](https://www.bundestag.de/presse/hib/kurzmeldungen-1233318) · [Verteidigung](https://www.bundestag.de/dokumente/textarchiv/2026/kw46-pa-haushalt-1231890) · [Gesundheit](https://www.bundestag.de/presse/hib/kurzmeldungen-1233582) · [BMUKN](https://www.bundestag.de/presse/hib/kurzmeldungen-1233584)
+
+### Ursache, Wirkung und Verantwortung: Wo die Nachweise fehlen
+
+| Stufe | Gesuchte Größe | Status der übergreifenden Bilanz |
 |---|---|---|
-| 97 → 60 gelistete Depositionsmesspunkte (2019–2024) | −37 Messpunkte; Stationsentscheidungen und Ersatzmessungen nicht vollständig belegt | Veränderungen der räumlichen Beobachtungsabdeckung nicht vollständig erklärbar |
-| 0 gelistete Messorte innerhalb von 20 km um den Ortsbezug Geseke (2019–2024); nächster ca. 68 km | Keine Werte dieses Depositionsprogramms im angegebenen Nahbereich | Lokale Deposition durch dieses Programm allein nicht quantifizierbar |
-| Nickel an 43 festen Messorten: 43,11 → 50,16 µg/m²/Tag | Verknüpfte Emissions-, Ausbreitungs- und Standortdaten fehlen | Anstieg nachgewiesen; Verursacher nicht bestimmt |
-| Stoffstrom → Umweltmedium → Exposition → Wirkung | Keine vollständig gekoppelte lokale Stoffbilanz und Expositionsreihe | Konkrete Gesundheits- oder Ökosystemwirkung einer Anlage nicht quantifiziert |
-| 9 institutionelle Anfragen, 4 Eingangsreaktionen | Keine dokumentierte vollständige fachliche Prüfung der vier Anlagen | Einzelfragen bislang ohne nachgewiesenen vollständigen Sachentscheid |
+| Verursacher | Stoffmenge pro Anlage, Zeitraum und Umweltmedium | Teilbestände und einzelne Meldungen, keine vollständige gekoppelte Stoffbilanz |
+| Exposition | Konzentration am Ort und Dauer der Einwirkung | Teilmessungen; örtliche und analytische Lücken |
+| Wirkung | Messbare Umwelt- und Gesundheitsfolgen mit geeigneten Vergleichsgruppen | Quellen und Teilbefunde; standortspezifische Zuordnung offen |
+| Schaden | Monetarisierte Umwelt- und Gesundheitsschäden | Für Europa modelliert, für konkrete Werke nicht vollständig zugeordnet |
+| Kostenträger | Tatsächliche Zahlungen je Betreiber, Staat, Kasse und Haushalt | Keine vollständige kausale Lastenbilanz |
+| Kontrolle | Wer wurde informiert, wie wurde geprüft, was wurde verändert? | 9 institutionelle Anfragen an NGOs; 4 dokumentierte Reaktionen, davon 1 automatische. Keine daraus belegte vollständige Sachprüfung der vier Anlagen. |
 
-[Datengrundlage und Rechenweg](analysis/SOLL_IST_WIRKUNG.md) · [Kausalitätsregister SL-01–07](analysis/STATE_OF_KNOWING.md) · [Korrespondenz](correspondence/README.md)
+![Ursache-Wirkung-Kette mit markierten Nachweislücken](figures/03_ursache_wirkung_luecken.png)
 
-![Ursache-Wirkung-Kette mit markierten Nachweislücken und dem Nahbereich Geseke](figures/03_ursache_wirkung_luecken.png)
+[Datengrundlage](analysis/SOLL_IST_WIRKUNG.md) · [Erkenntnisregister](analysis/STATE_OF_KNOWING.md) · [Korrespondenz](correspondence/README.md)
 
 ## Wirtschaftliche Verantwortung: Wettbewerb, Schäden und Kosten
 
@@ -45,7 +93,7 @@ Die vollständige stoffbezogene Zuordnung muss zwischen besprochenen, geregelten
 
 ## Versions- und Veröffentlichungsstand
 
-Die öffentlich abrufbare PDF-Arbeitsfassung unten trägt die Versionsnummer V03. Der spätere interne Gesamtarbeitsstand V31 sowie weitere Nachträge sind noch nicht vollständig in den öffentlichen Bestand übernommen. Die Startseite und die vorhandenen Einzelauswertungen ersetzen diese Gesamtfassung nicht; sie werden bei der Übernahme als bestehender Quellen- und Nachweisbestand erhalten.
+Die öffentlich abrufbare PDF-Arbeitsfassung unten trägt die Versionsnummer V03. Der spätere interne Gesamtarbeitsstand V31 sowie die bis V37 fortgeschriebenen Nachträge sind noch nicht vollständig in den öffentlichen Bestand übernommen. Die Startseite und die vorhandenen Einzelauswertungen ersetzen diese Gesamtfassung nicht; sie werden bei der Übernahme als bestehender Quellen- und Nachweisbestand erhalten.
 
 ## 1. Luft: Messabdeckung und Schadstoffdeposition in NRW
 
@@ -61,8 +109,6 @@ Die öffentlich abrufbare PDF-Arbeitsfassung unten trägt die Versionsnummer V03
 | 2024 | 60 | 56 | 43 (76,8 %) |
 
 **2019–2024: 37 weniger gelistete Messpunkte (−38,1 %), 40 weniger numerische Nickelwerte (−41,7 %).**
-
-![Zeitreihe: Rückgang der gelisteten Messpunkte und numerischen Nickelwerte 2019–2024](figures/01_messabdeckung.png)
 
 **Abgleich der Schwellenzählung:** Die obige Tabelle verwendet die nach amtlicher Rundungsregel im [SOLL–IST–WIRKUNG-Audit](analysis/SOLL_IST_WIRKUNG.md) ausgewiesenen Zählungen (62, 54, 54, 55, 49, 43). Die ältere [Auswertungs-CSV](data/derived/nrw-deposition/Auswertung_2019_2024.csv) enthält abweichend 63, 55, 55, 56, 49, 43. Beide Bestände bleiben erhalten; die Zählungen werden nicht vermischt. Die Anzahlen der gelisteten Messpunkte und numerischen Nickelwerte stimmen überein.
 
