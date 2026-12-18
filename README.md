@@ -18,6 +18,35 @@ Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-5
 
 ![Ursache-Wirkung-Kette mit markierten Nachweislücken und dem Nahbereich Geseke](figures/03_ursache_wirkung_luecken.png)
 
+## Wirtschaftliche Verantwortung: Wettbewerb, Schäden und Kosten
+
+| Nachweis aus vorhandenen Quellen | Zahl / Zeitraum | Bedeutung | Offene Zuordnung |
+|---|---|---|---|
+| Regionale Grauzementkartelle, gerichtliche Feststellungen | Ausgangsabrede vom 13.03.1990; BGH-Beschluss 26.02.2013 | Regionale Mengenabsprachen schränkten den Wettbewerb ein. | Keine Aussage über heute bestehende Absprachen ohne aktuelle Belege. |
+| Externe Kosten der Industrie-Luftverschmutzung in Europa (EEA) | 2012–2021: 2,7–4,3 Billionen EUR modellierte Kosten insgesamt, rund 268–428 Mrd. EUR pro Jahr | Luftverschmutzung verursacht gesellschaftliche Gesundheits- und Umweltschäden. | Anteil einzelner Werke, tatsächliche Zahlungen, Kostenträger und bereits internalisierte Kosten gesondert ermitteln. |
+| Öffentliche Haushalte Deutschlands, 2025, kassenstatistisch konsolidiert (Destatis) | Einnahmen 2.080,742 Mrd. EUR; Ausgaben 2.208,034 Mrd. EUR; Finanzierungssaldo −127,292 Mrd. EUR | Quantifizierter öffentlicher Finanzrahmen. | Diese Aggregate weisen nicht aus, welcher Umweltverursacher für welche konkreten Schäden aufkommt. |
+
+**Ursache → Wirkung:** Wettbewerbsbeschränkung → Einfluss auf Marktbedingungen; Emission → Ausbreitung → Exposition → Schaden → Kosten. Beide Wirkpfade sind getrennt zu belegen. Eine Verbindung von Kartellgewinnen und konkreten Umweltschäden erfordert zusätzliche unternehmens-, stoff- und zeitraumbezogene Nachweise. Für eine Kostenbilanz müssen tatsächliche Zahlungen, modellierte Schäden und nicht von den Verursachern getragene Kosten unterschieden werden.
+
+[Juristische und historische Nachweise einschließlich BGH-Feststellungen und EEA-Kostenstudie](analysis/HISTORISCHE_VERANTWORTUNG.md) · [Destatis: jährliche Einnahmen, Ausgaben und Finanzierungssaldo öffentlicher Haushalte](https://www.destatis.de/DE/Themen/Staat/Oeffentliche-Finanzen/Ausgaben-Einnahmen/Tabellen/liste-ausgaben-einnahmen-finanzierungssaldo-jaehrlich.html)
+
+## Trinkwasser: Was wurde tatsächlich untersucht?
+
+Der interne Arbeitsbestand enthält 55 Sitzungs-/Ergebnisprotokolle der Trinkwasserkommission (2010–2025) und eine Geschäftsordnung; zu allen 56 Dokumenten liegt eine Textauslesung vor. Die Protokolle sind noch nicht Bestandteil dieses öffentlichen Archivs. Diese Zahl bezeichnet Dokumente, nicht untersuchte Stoffe oder Wasserproben.
+
+| Datenebene | Was sie nachweist | Was sie nicht nachweist |
+|---|---|---|
+| Kommissionsprotokoll | Fachliche Erörterungen und Empfehlungen, soweit im Dokument belegt | Konzentration eines Stoffes im örtlichen Trinkwasser |
+| Rechtlicher Parameter bzw. Grenzwert | Anforderungen im jeweiligen Geltungsbereich | Ob ein bestimmter Stoff tatsächlich gemessen wurde |
+| Laborbericht einer Probe | Untersuchte Parameter, Ort, Datum, Ergebnis und gegebenenfalls Nachweis-/Bestimmungsgrenze | Abwesenheit sämtlicher nicht untersuchter Stoffe |
+| Fehlender oder nicht untersuchter Parameter | Lücke im konkreten Mess- und Informationsbestand | Weder Nachweis einer Belastung noch Entwarnung |
+
+Die vollständige stoffbezogene Zuordnung muss zwischen besprochenen, geregelten, untersuchten und tatsächlich nachgewiesenen Stoffen unterscheiden. Eine bloße Dokumentenzahl ersetzt keine Messabdeckungsbilanz. Eine Aussage über Tausende Stoffe in einer bestimmten Trinkwasserprobe wäre ohne entsprechende Analytik nicht belegt.
+
+## Versions- und Veröffentlichungsstand
+
+Die öffentlich abrufbare PDF-Arbeitsfassung unten trägt die Versionsnummer V03. Der spätere interne Gesamtarbeitsstand V31 sowie weitere Nachträge sind noch nicht vollständig in den öffentlichen Bestand übernommen. Die Startseite und die vorhandenen Einzelauswertungen ersetzen diese Gesamtfassung nicht; sie werden bei der Übernahme als bestehender Quellen- und Nachweisbestand erhalten.
+
 ## 1. Luft: Messabdeckung und Schadstoffdeposition in NRW
 
 [29 amtliche Jahresdateien 1996–2024](data/original/nrw-deposition/) · [Auswertung 2019–2024](data/derived/nrw-deposition/) · [Berechnung und Beurteilungsgrundlagen](analysis/SOLL_IST_WIRKUNG.md)
