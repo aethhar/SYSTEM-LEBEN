@@ -12,7 +12,7 @@ Die Untersuchung folgt einer überprüfbaren Kette:
 
 **Wissen → Entscheidung → Finanzierung → Umsetzung → Messung → Wirkung → Korrektur**
 
-Jeder Schritt soll auf Originalquellen, Messgrößen, Zeiträumen und Zuständigkeiten beruhen. Dabei werden Dimension, Relation und Proportion sichtbar: Welche Substanz, in welcher Menge, in welchem Medium, an welchem Ort, über welchen Zeitraum und mit welchem nachgewiesenen Ergebnis?
+Die vorliegenden Auswertungen beruhen auf den jeweils verlinkten Originalquellen, Messwerten, Bezugsgrößen und Zeiträumen. Für jede konkrete Aussage ist erkennbar, welche Quelle sie belegt und welche Angaben fehlen. Wo ein Nachweis fehlt, ist die Frage offen. Dimension, Relation und Proportion werden durch Substanz, Menge, Einheit, Medium, Ort, Zeitraum und nachgewiesene Wirkung beschrieben.
 
 ## Drei konkrete Einstiege
 
@@ -48,7 +48,7 @@ Die Frage ist nicht nur, ob eine einzelne Messung formal den Vorgaben entspricht
 | Gesundheit und Entwicklung | Exposition, Dosis, Diagnostik, Leitlinien und Forschungslücken | [Wissenschaftliche Arbeitsfassung V03 (PDF)](SYSTEM_LEBEN_Wissenschaftliche_Arbeitsfassung_V03.pdf), [Literatur- und Leitlinienaudit](analysis/HISTORISCHES_WISSEN_LEITLINIEN_EVIDENZAUDIT.md) |
 | Biodiversität | Messungen zu Insekten, Wirkung von Schutzprogrammen | [Hallmann 2017](data/original/hallmann-2017/), [Schwebfliegen](data/original/hallmann-hoverflies-2020/) |
 | Historische Verantwortung | Archivquellen, Zwangsarbeit, Menschenrechtsverletzungen, dokumentierte institutionelle Geschichte | [Historische Verantwortung](analysis/HISTORISCHE_VERANTWORTUNG.md), [NS-Forschungsbestandsregister](analysis/NS_FORSCHUNG_BESTANDSREGISTER.md), [Quellenmatrix](analysis/NS_FORSCHUNG_LEITLINIEN_QUELLENMATRIX.md), [Arolsen/Geseke](analysis/AROLSEN_GESEKE_QUELLENPFAD.md) |
-| Finanzierung, Transparenz und Verantwortung | Wer erhält welche Mittel für welche Leistungen, Wie wird die Wirkung nachgewiesen? | [Forschungsethik und Transparenz](analysis/FORSCHUNGSETHIK_RECHTE_TRANSPARENZ.md), [Prüfraster](analysis/SOLL_IST_WIRKUNG.md) |
+| Finanzierung, Transparenz und Verantwortung | Wer erhält welche Mittel für welche Leistungen? Welche Wirkung ist nachgewiesen? | [Forschungsethik und Transparenz](analysis/FORSCHUNGSETHIK_RECHTE_TRANSPARENZ.md), [Prüfraster](analysis/SOLL_IST_WIRKUNG.md) |
 | Dialog mit den zuständigen Institutionen | Konkrete Anfragen, Antworten, Zuständigkeiten und ausstehende Informationen | [Korrespondenz und Adressaten](correspondence/README.md) |
 
 ## An wen richtet sich die Untersuchung – und was wird erbeten?
