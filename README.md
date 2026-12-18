@@ -4,6 +4,10 @@
 
 Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-552X) · Stand 18.12.2026
 
+**[Forschungsrelease V38 – Gesamtsynthese](release/2026-12-18/SYSTEM_LEBEN_Gesamtsynthese_V38.md)** · [Belegregister (50 Prüffragen)](release/2026-12-18/BELEGREGISTER.csv)
+
+**Intention → Ursache/Mittel → Wirkung → unabhängige Kontrolle → Korrektur.** Das zentrale Paradox: Eine erfüllte Kennzahl oder eine getätigte Ausgabe beweist noch keine tatsächliche Verbesserung. Maßstab ist das Leben: Gesundheit, Regeneration, Umwelt, Selbstbestimmung und nachvollziehbare Gerechtigkeit.
+
 ## Was wird beobachtet – und was bleibt unbeobachtet?
 
 SYSTEM LEBEN untersucht, wie industrielle Produktion, staatliche Kontrolle, Umweltbelastung und die Verteilung von Folgekosten zusammenhängen. Die folgenden Vergleiche zeigen überprüfbare Größenordnungen; sie sind keine Behauptung, dass alle Befunde dieselbe Ursache haben.
@@ -121,7 +125,7 @@ Die vollständige stoffbezogene Zuordnung muss zwischen besprochenen, geregelten
 
 ## Versions- und Veröffentlichungsstand
 
-Die öffentlich abrufbare PDF-Arbeitsfassung unten trägt die Versionsnummer V03. Der spätere interne Gesamtarbeitsstand V31 sowie die bis V37 fortgeschriebenen Nachträge sind noch nicht vollständig in den öffentlichen Bestand übernommen. Die Startseite und die vorhandenen Einzelauswertungen ersetzen diese Gesamtfassung nicht; sie werden bei der Übernahme als bestehender Quellen- und Nachweisbestand erhalten.
+**Öffentliche Gesamtsynthese V38 (18.12.2026):** Die kumulative Arbeitsfassung V33 (V02–V33), beide V32-Zweige und die Nachträge V34–V37 sind thematisch integriert. [Gesamtsynthese V38](release/2026-12-18/SYSTEM_LEBEN_Gesamtsynthese_V38.md) · [Belegregister mit 50 Prüffragen](release/2026-12-18/BELEGREGISTER.csv). Die ursprüngliche PDF-Arbeitsfassung V03 und alle bisherigen öffentlichen Daten und Analysen bleiben erhalten. V38 ist eine veröffentlichungsfähige Synthese, keine vollständige Abschrift vertraulicher Akten und kein abgeschlossener Wirkungs- oder Kausalnachweis.
 
 ## 1. Luft: Messabdeckung und Schadstoffdeposition in NRW
 
