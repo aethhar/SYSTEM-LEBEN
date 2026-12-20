@@ -2,6 +2,9 @@
 
 **SEIN statt HABEN**
 
+**[Neue Forschungssynthese – Langzeitexposition, Stoffgemische und Niedrigdosis (20.12.2026)](release/2026-12-20/LANGZEITEXPOSITION_STOFFGEMISCHE_NIEDRIGDOSIS.md)** — PFAS, TFA, Metalle, Dosis-Wirkungs-Beziehungen, Rastatt-Längsschnitt, regionale Messlücken und konkrete Schutzmaßnahmen; integriert Vorarbeiten bis V42.
+
+
 Janine Geßner · [ORCID 0009-0000-0017-552X](https://orcid.org/0009-0000-0017-552X) · Stand 18.12.2026
 
 **[Vollständigkeitsabgleich: 1.015 Archivdateien, 56 TWK-Originalquellen und 963 Fundstellen](release/2026-12-18/abgleich/VOLLSTAENDIGKEITSABGLEICH.md)** — Quelldatei, Bearbeitungsstatus und öffentliche Bereitstellung getrennt überprüfbar.
