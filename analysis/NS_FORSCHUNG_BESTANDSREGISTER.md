@@ -37,3 +37,8 @@ NARA Record Group 238, Mikrofilm M887, Ärzteprozess (NMT 1): 46 Rollen, 30 engl
 6. Einwilligung, Qualität, Interessenkonflikte, unabhängige Validierung und Opferwürde berücksichtigen. Keine heutige individuelle Krankheitsursache aus historischen Akten ableiten.
 
 Verknüpft mit [Quellenmatrix](NS_FORSCHUNG_LEITLINIEN_QUELLENMATRIX.md), [Evidenzaudit](HISTORISCHES_WISSEN_LEITLINIEN_EVIDENZAUDIT.md), [STATE OF KNOWING](STATE_OF_KNOWING.md).
+
+
+## Fortschreibung vom 22.12.2026
+
+[Quellenkonkordanz, historische Urteilsfundstellen und neun verifizierte Dokumentzuordnungen](NS_FORSCHUNG_QUELLENFORTSCHREIBUNG_20261222.md). Die neue Fassung ergänzt dieses Register; sie ersetzt nicht die noch offene vollständige Aktenprüfung.
